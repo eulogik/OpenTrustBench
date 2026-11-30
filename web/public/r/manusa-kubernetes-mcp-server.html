@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://opentrustbench.com/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"manusa__kubernetes-mcp-server — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of manusa__kubernetes-mcp-server: 1 findings (1 critical), permission scope excessive.","datePublished":"2026-11-23","dateModified":"2026-11-23","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/manusa-kubernetes-mcp-server.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"manusa__kubernetes-mcp-server — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of manusa__kubernetes-mcp-server: 1 findings (1 critical), permission scope excessive.","datePublished":"2026-11-30","dateModified":"2026-11-30","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/manusa-kubernetes-mcp-server.html"}]}</script>
 <link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body data-scan="2026-11-23">
+<body data-scan="2026-11-30">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="nav-inner">
 <a class="brand" href="../"><span class="brand-mark">O</span>OpenTrustBench</a>
@@ -33,12 +33,12 @@
 <p class="eyebrow">Trust Card · Static snapshot</p>
 <h1>manusa__kubernetes-mcp-server <span class="grade ">U</span></h1>
 <p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 1 findings (1 critical) · scope excessive · Not ranked: insufficient static coverage.</p>
-<p class="muted">Scanned 2026-11-23 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream manusa/kubernetes-mcp-server @ 6896552 (2026-11-23)</p>
+<p class="muted">Scanned 2026-11-30 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream manusa/kubernetes-mcp-server @ 0781708 (2026-11-30)</p>
 <h2>Score breakdown</h2>
 <p>No numeric score or breakdown: insufficient static coverage. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <p class="muted">Insufficient static coverage: Unsupported source present; Scan limits reached; Symlinks or special files were not examined. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <h2>Coverage: limited</h2>
-<p>Static-heuristic scope: 349 analyzed / 1107 discovered files; 682 unsupported source files; 790 excluded; 0 read errors; 7 truncations. This is not a semantic coverage percentage or proof of safety.</p>
+<p>Static-heuristic scope: 360 analyzed / 1118 discovered files; 682 unsupported source files; 874 excluded; 0 read errors; 7 truncations. This is not a semantic coverage percentage or proof of safety.</p>
 <ul><li>Unsupported source present</li><li>Scan limits reached</li><li>Symlinks or special files were not examined</li><li>Coverage describes the files read and regex rules applied, not semantic, runtime, or dependency coverage.</li><li>Supported code is JavaScript, TypeScript, and Python; JSON/YAML receive only the credential rule.</li><li>Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.</li><li>Ignored directories, declarations, and non-implementation assets are outside rule scope.</li></ul>
 <details><summary>File coverage, applied rules and scan limits</summary><pre>{
   &quot;mode&quot;: &quot;static-heuristic&quot;,
@@ -54,7 +54,7 @@
     &quot;Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.&quot;,
     &quot;Ignored directories, declarations, and non-implementation assets are outside rule scope.&quot;
   ],
-  &quot;discoveredFiles&quot;: 1107,
+  &quot;discoveredFiles&quot;: 1118,
   &quot;analyzedFiles&quot;: [
     {
       &quot;path&quot;: &quot;.github/dependabot.yml&quot;,
@@ -86,7 +86,16 @@
     {
       &quot;path&quot;: &quot;.github/workflows/build.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 4821,
+      &quot;bytes&quot;: 5232,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;.github/workflows/bump-loki-operator.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 3618,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -570,6 +579,51 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/agent.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 119,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/agent.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 132,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/agent.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 116,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/agent.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 118,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/agent.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 129,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;evals/core-eval-testing/builtin-google/agent.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
       &quot;bytes&quot;: 115,
@@ -600,6 +654,24 @@
       &quot;path&quot;: &quot;evals/core-eval-testing/builtin-google/eval-obs.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
       &quot;bytes&quot;: 16803,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/agent.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 133,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/agent.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 135,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -1335,7 +1407,7 @@
     {
       &quot;path&quot;: &quot;evals/tasks/core/resize-pvc/artifacts/storage-pvc.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 436,
+      &quot;bytes&quot;: 294,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -1945,9 +2017,36 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;evals/tasks/kubevirt/restart-vm-with-run-policy/task.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 2615,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;evals/tasks/kubevirt/restore-vm/task.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
       &quot;bytes&quot;: 4163,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;evals/tasks/kubevirt/set-run-strategy-once/task.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 2459,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;evals/tasks/kubevirt/set-run-strategy-rerun-on-failure/task.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 2673,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -2854,7 +2953,7 @@
     {
       &quot;path&quot;: &quot;pkg/mcp/testdata/toolsets-kubevirt-tools.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 25116,
+      &quot;bytes&quot;: 25534,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -4063,6 +4162,246 @@
       &quot;reason&quot;: &quot;non-regular-file&quot;
     },
     {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-all.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-argo.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-config-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-core-readonly.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-core.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-helm.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-kiali-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-kiali.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-kubevirt.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-netobserv.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-obs.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/eval-tekton.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-all.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-argo.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-config-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-core-readonly.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-core.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-helm.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-kiali-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-kiali.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-kubevirt.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-netobserv.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-obs.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/eval-tekton.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-all.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-argo.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-config-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-core-readonly.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-core.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-helm.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-kiali-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-kiali.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-kubevirt.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-netobserv.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-obs.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/eval-tekton.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-all.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-argo.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-config-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-core-readonly.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-core.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-helm.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-kiali-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-kiali.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-kubevirt.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-netobserv.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-obs.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-previous/eval-tekton.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-all.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-argo.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-config-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-core-readonly.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-core.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-helm.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-kiali-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-kiali.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-kubevirt.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-netobserv.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-obs.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemma-latest/eval-tekton.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
       &quot;path&quot;: &quot;evals/core-eval-testing/builtin-google/eval-all.yaml&quot;,
       &quot;reason&quot;: &quot;non-regular-file&quot;
     },
@@ -4096,6 +4435,102 @@
     },
     {
       &quot;path&quot;: &quot;evals/core-eval-testing/builtin-google/eval-tekton.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-all.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-argo.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-config-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-core-readonly.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-core.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-helm.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-kiali-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-kiali.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-kubevirt.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-netobserv.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-obs.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-latest/eval-tekton.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-all.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-argo.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-config-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-core-readonly.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-core.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-helm.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-kiali-multicluster.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-kiali.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-kubevirt.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-netobserv.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-obs.yaml&quot;,
+      &quot;reason&quot;: &quot;non-regular-file&quot;
+    },
+    {
+      &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gpt-previous/eval-tekton.yaml&quot;,
       &quot;reason&quot;: &quot;non-regular-file&quot;
     },
     {
