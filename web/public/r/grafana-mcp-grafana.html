@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>grafana__mcp-grafana — Trust Card (Grade U) · OpenTrustBench</title>
-<meta name="description" content="Static security scan of grafana__mcp-grafana: grade U (Ungraded — insufficient static coverage), 2 findings, scope excessive. Not ranked: insufficient static coverage.">
+<meta name="description" content="Static security scan of grafana__mcp-grafana: grade U (Ungraded — insufficient static coverage), 3 findings, scope excessive. Not ranked: insufficient static coverage.">
 <link rel="canonical" href="https://opentrustbench.com/r/grafana-mcp-grafana.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="grafana__mcp-grafana — OpenTrustBench Grade U">
@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://opentrustbench.com/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"grafana__mcp-grafana — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of grafana__mcp-grafana: 2 findings (1 critical), permission scope excessive.","datePublished":"2026-11-30","dateModified":"2026-11-30","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/grafana-mcp-grafana.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"grafana__mcp-grafana — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of grafana__mcp-grafana: 3 findings (2 critical), permission scope excessive.","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/grafana-mcp-grafana.html"}]}</script>
 <link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body data-scan="2026-11-30">
+<body data-scan="2026-12-07">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="nav-inner">
 <a class="brand" href="../"><span class="brand-mark">O</span>OpenTrustBench</a>
@@ -32,13 +32,13 @@
 <script>try{var d=new Date(document.body.dataset.scan);if((Date.now()-d.getTime())/864e5>30){document.getElementById('stale').hidden=false;}}catch(_){}</script>
 <p class="eyebrow">Trust Card · Static snapshot</p>
 <h1>grafana__mcp-grafana <span class="grade ">U</span></h1>
-<p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 2 findings (1 critical) · scope excessive · Not ranked: insufficient static coverage.</p>
-<p class="muted">Scanned 2026-11-30 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream grafana/mcp-grafana @ 54a93e1 (2026-11-30)</p>
+<p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 3 findings (2 critical) · scope excessive · Not ranked: insufficient static coverage.</p>
+<p class="muted">Scanned 2026-12-07 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream grafana/mcp-grafana @ d00f5e8 (2026-12-07)</p>
 <h2>Score breakdown</h2>
 <p>No numeric score or breakdown: insufficient static coverage. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <p class="muted">Insufficient static coverage: Unsupported source present; Scan limits reached. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <h2>Coverage: limited</h2>
-<p>Static-heuristic scope: 249 analyzed / 811 discovered files; 430 unsupported source files; 562 excluded; 0 read errors; 1 truncations. This is not a semantic coverage percentage or proof of safety.</p>
+<p>Static-heuristic scope: 259 analyzed / 852 discovered files; 458 unsupported source files; 593 excluded; 0 read errors; 1 truncations. This is not a semantic coverage percentage or proof of safety.</p>
 <ul><li>Unsupported source present</li><li>Scan limits reached</li><li>Coverage describes the files read and regex rules applied, not semantic, runtime, or dependency coverage.</li><li>Supported code is JavaScript, TypeScript, and Python; JSON/YAML receive only the credential rule.</li><li>Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.</li><li>Ignored directories, declarations, and non-implementation assets are outside rule scope.</li></ul>
 <details><summary>File coverage, applied rules and scan limits</summary><pre>{
   &quot;mode&quot;: &quot;static-heuristic&quot;,
@@ -53,7 +53,7 @@
     &quot;Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.&quot;,
     &quot;Ignored directories, declarations, and non-implementation assets are outside rule scope.&quot;
   ],
-  &quot;discoveredFiles&quot;: 811,
+  &quot;discoveredFiles&quot;: 852,
   &quot;analyzedFiles&quot;: [
     {
       &quot;path&quot;: &quot;.claude/skills/shared-testing-source.json&quot;,
@@ -126,9 +126,18 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;.github/actions/setup-bench/action.yml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 1050,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;.github/actions/setup-mise/action.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 2050,
+      &quot;bytes&quot;: 2087,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -155,7 +164,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/browser-e2e.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 2727,
+      &quot;bytes&quot;: 3797,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -191,7 +200,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/e2e.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 2403,
+      &quot;bytes&quot;: 2797,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -200,7 +209,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/integration.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 5765,
+      &quot;bytes&quot;: 6056,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -209,7 +218,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/mcpb.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 1903,
+      &quot;bytes&quot;: 2061,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -218,7 +227,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/release.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 4136,
+      &quot;bytes&quot;: 4097,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -227,7 +236,16 @@
     {
       &quot;path&quot;: &quot;.github/workflows/renderer-provenance.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 1798,
+      &quot;bytes&quot;: 1990,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;.github/workflows/report-frontend-coverage-to-bench.yml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 2201,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -254,7 +272,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/token-check.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 8176,
+      &quot;bytes&quot;: 8350,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -263,7 +281,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/unit.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 3007,
+      &quot;bytes&quot;: 3125,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -290,7 +308,7 @@
     {
       &quot;path&quot;: &quot;docker-compose.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 13845,
+      &quot;bytes&quot;: 13773,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -340,18 +358,61 @@
       ]
     },
     {
-      &quot;path&quot;: &quot;renovate.json&quot;,
+      &quot;path&quot;: &quot;package.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 4305,
+      &quot;bytes&quot;: 83,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
       ]
     },
     {
+      &quot;path&quot;: &quot;pnpm-lock.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 218732,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;pnpm-workspace.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 217,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;renovate.json&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 4106,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;scripts/bench/coverage-report.mjs&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 666,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;scripts/build-mcpb.mjs&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 10307,
+      &quot;bytes&quot;: 10305,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1235,7 +1296,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/app/ChartPicker.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 1308,
+      &quot;bytes&quot;: 1328,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1281,6 +1342,22 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;ui/mcp-apps/app/SaveChart.tsx&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 18307,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;ui/mcp-apps/app/TraceApplication.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
       &quot;bytes&quot;: 1986,
@@ -1299,7 +1376,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/app/VizApplication.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 8127,
+      &quot;bytes&quot;: 14468,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1347,7 +1424,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/app/appHostState.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 19193,
+      &quot;bytes&quot;: 24583,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1491,7 +1568,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/app/vizMessage.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3466,
+      &quot;bytes&quot;: 5651,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1553,9 +1630,25 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;ui/mcp-apps/app/vizSave.ts&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 9722,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;ui/mcp-apps/app/vizSpec.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4746,
+      &quot;bytes&quot;: 5276,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1587,7 +1680,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/e2e/specs/apps.spec.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5861,
+      &quot;bytes&quot;: 9038,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1619,7 +1712,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/e2e/specs/viz-integration.spec.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 8245,
+      &quot;bytes&quot;: 33039,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1635,7 +1728,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/e2e/specs/viz-screenshots.spec.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2412,
+      &quot;bytes&quot;: 2393,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1717,7 +1810,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/harness/host.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5256,
+      &quot;bytes&quot;: 8545,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1765,7 +1858,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/harness/scenarios.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4253,
+      &quot;bytes&quot;: 7503,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1781,7 +1874,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/harness/vite.config.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5762,
+      &quot;bytes&quot;: 6448,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1811,18 +1904,9 @@
       ]
     },
     {
-      &quot;path&quot;: &quot;ui/mcp-apps/package-lock.json&quot;,
-      &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 330957,
-      &quot;nonEmpty&quot;: true,
-      &quot;ruleIds&quot;: [
-        &quot;AT-SEC-002&quot;
-      ]
-    },
-    {
       &quot;path&quot;: &quot;ui/mcp-apps/package.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 2112,
+      &quot;bytes&quot;: 2277,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -1831,7 +1915,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/playwright.config.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 905,
+      &quot;bytes&quot;: 911,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1959,7 +2043,23 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/scripts/renderer.mjs&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 17962,
+      &quot;bytes&quot;: 17963,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;ui/mcp-apps/scripts/theme.mjs&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 3687,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2023,7 +2123,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/src/McpAppShell.styles.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7111,
+      &quot;bytes&quot;: 10051,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2039,7 +2139,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/src/McpAppShell.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 8063,
+      &quot;bytes&quot;: 8835,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2055,7 +2155,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/src/Picker.styles.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 1223,
+      &quot;bytes&quot;: 2917,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2071,7 +2171,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/src/Picker.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3519,
+      &quot;bytes&quot;: 7098,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2103,7 +2203,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/src/QueryBlock.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3850,
+      &quot;bytes&quot;: 4647,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2135,7 +2235,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/src/design.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 6311,
+      &quot;bytes&quot;: 6410,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2279,7 +2379,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/src/trace/TraceViewer.styles.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 10730,
+      &quot;bytes&quot;: 10714,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2343,7 +2443,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/src/viz/Bullet.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5491,
+      &quot;bytes&quot;: 5488,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2727,7 +2827,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/test/picker.test.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2349,
+      &quot;bytes&quot;: 5543,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2743,7 +2843,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/test/query-block.test.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5201,
+      &quot;bytes&quot;: 6323,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2919,7 +3019,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/test/viz-message.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 737,
+      &quot;bytes&quot;: 2956,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2967,7 +3067,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/test/viz-renderer-icons.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4362,
+      &quot;bytes&quot;: 4915,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2999,7 +3099,39 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/test/viz-renderer-view.test.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 18471,
+      &quot;bytes&quot;: 23052,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;ui/mcp-apps/test/viz-save-notebook.test.tsx&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 11598,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;ui/mcp-apps/test/viz-save.test.tsx&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 31749,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3015,7 +3147,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/test/viz-spec.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4341,
+      &quot;bytes&quot;: 4898,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3031,7 +3163,7 @@
     {
       &quot;path&quot;: &quot;ui/mcp-apps/test/vizFixtures.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 1055,
+      &quot;bytes&quot;: 1281,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3095,6 +3227,22 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;ui/mcp-apps/vitest.coverage.config.ts&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 475,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;ui/mcp-apps/viz-renderer.vite.config.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
       &quot;bytes&quot;: 3200,
@@ -3124,15 +3272,6 @@
         &quot;AT-SEC-006&quot;,
         &quot;AT-SEC-007&quot;,
         &quot;AT-COMP-001&quot;
-      ]
-    },
-    {
-      &quot;path&quot;: &quot;ui/panel-viewer/package-lock.json&quot;,
-      &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 47435,
-      &quot;nonEmpty&quot;: true,
-      &quot;ruleIds&quot;: [
-        &quot;AT-SEC-002&quot;
       ]
     },
     {
@@ -3207,6 +3346,7 @@
     &quot;cmd/mcp-grafana/main_test.go&quot;,
     &quot;cmd/mcp-grafana/mcp_apps_test.go&quot;,
     &quot;cmd/mcp-grafana/rbac_cloud_test.go&quot;,
+    &quot;cmd/mcp-grafana/rbac_dbo11y_fixtures_test.go&quot;,
     &quot;cmd/mcp-grafana/rbac_fixtures_test.go&quot;,
     &quot;cmd/mcp-grafana/rbac_test.go&quot;,
     &quot;cmd/mcp-grafana/readme_test.go&quot;,
@@ -3293,6 +3433,8 @@
     &quot;testdata/provisioning-repo-seed.sh&quot;,
     &quot;testdata/quickwit-seed.sh&quot;,
     &quot;tls_test.go&quot;,
+    &quot;tool_permissions_filter.go&quot;,
+    &quot;tool_permissions_filter_test.go&quot;,
     &quot;tools/admin.go&quot;,
     &quot;tools/admin_integration_test.go&quot;,
     &quot;tools/admin_test.go&quot;,
@@ -3358,6 +3500,8 @@
     &quot;tools/assistant_test.go&quot;,
     &quot;tools/azuremonitor.go&quot;,
     &quot;tools/azuremonitor_integration_test.go&quot;,
+    &quot;tools/azuremonitor_metrics.go&quot;,
+    &quot;tools/azuremonitor_metrics_test.go&quot;,
     &quot;tools/azuremonitor_test.go&quot;,
     &quot;tools/catalog.go&quot;,
     &quot;tools/catalog_readonly_test.go&quot;,
@@ -3378,9 +3522,12 @@
     &quot;tools/config.go&quot;,
     &quot;tools/dashboard.go&quot;,
     &quot;tools/dashboard_deeplink_test.go&quot;,
+    &quot;tools/dashboard_gitsync.go&quot;,
+    &quot;tools/dashboard_gitsync_test.go&quot;,
     &quot;tools/dashboard_helpers.go&quot;,
     &quot;tools/dashboard_helpers_test.go&quot;,
     &quot;tools/dashboard_k8s_test.go&quot;,
+    &quot;tools/dashboard_legacy_datasource_test.go&quot;,
     &quot;tools/dashboard_property_unit_test.go&quot;,
     &quot;tools/dashboard_query_preparation.go&quot;,
     &quot;tools/dashboard_query_preparation_test.go&quot;,
@@ -3399,6 +3546,9 @@
     &quot;tools/datasources_fallback_unit_test.go&quot;,
     &quot;tools/datasources_test.go&quot;,
     &quot;tools/datasources_unit_test.go&quot;,
+    &quot;tools/dbo11y.go&quot;,
+    &quot;tools/dbo11y_contract_test.go&quot;,
+    &quot;tools/dbo11y_test.go&quot;,
     &quot;tools/docs.go&quot;,
     &quot;tools/docs_unit_test.go&quot;,
     &quot;tools/ds_query.go&quot;,
@@ -3406,6 +3556,15 @@
     &quot;tools/elasticsearch.go&quot;,
     &quot;tools/elasticsearch_format_test.go&quot;,
     &quot;tools/elasticsearch_test.go&quot;,
+    &quot;tools/errortracking.go&quot;,
+    &quot;tools/errortracking_errors.go&quot;,
+    &quot;tools/errortracking_errors_test.go&quot;,
+    &quot;tools/errortracking_heatmaps.go&quot;,
+    &quot;tools/errortracking_heatmaps_test.go&quot;,
+    &quot;tools/errortracking_projects.go&quot;,
+    &quot;tools/errortracking_projects_test.go&quot;,
+    &quot;tools/errortracking_sourcemaps.go&quot;,
+    &quot;tools/errortracking_sourcemaps_test.go&quot;,
     &quot;tools/es_backend.go&quot;,
     &quot;tools/es_backend_dsquery_test.go&quot;,
     &quot;tools/es_backend_opensearch.go&quot;,
@@ -3537,6 +3696,11 @@
     &quot;tools/run_panel_query_neo4j_test.go&quot;,
     &quot;tools/run_panel_query_postgres_test.go&quot;,
     &quot;tools/run_panel_query_test.go&quot;,
+    &quot;tools/save_chart.go&quot;,
+    &quot;tools/save_chart_core.go&quot;,
+    &quot;tools/save_chart_notebook.go&quot;,
+    &quot;tools/save_chart_notebook_test.go&quot;,
+    &quot;tools/save_chart_test.go&quot;,
     &quot;tools/search.go&quot;,
     &quot;tools/search_test.go&quot;,
     &quot;tools/search_unit_test.go&quot;,
@@ -3564,9 +3728,12 @@
     &quot;tools/telemetry_dims_unit_test.go&quot;,
     &quot;tools/tempo.go&quot;,
     &quot;tools/tempo_ds_query.go&quot;,
+    &quot;tools/tempo_exceptions.go&quot;,
+    &quot;tools/tempo_exceptions_test.go&quot;,
     &quot;tools/tempo_integration_test.go&quot;,
     &quot;tools/tempo_trace_view.go&quot;,
     &quot;tools/tempo_trace_view_test.go&quot;,
+    &quot;tools/tempo_traceql_filters.go&quot;,
     &quot;tools/tempo_transport_test.go&quot;,
     &quot;tools/tempo_unit_test.go&quot;,
     &quot;tools/testcontext_test.go&quot;,
@@ -3757,6 +3924,10 @@
     },
     {
       &quot;path&quot;: &quot;cmd/mcp-grafana/rbac_cloud_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;cmd/mcp-grafana/rbac_dbo11y_fixtures_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4352,6 +4523,14 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;tool_permissions_filter.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tool_permissions_filter_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;tools/admin.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -4612,6 +4791,14 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;tools/azuremonitor_metrics.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/azuremonitor_metrics_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;tools/azuremonitor_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -4692,6 +4879,14 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;tools/dashboard_gitsync.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/dashboard_gitsync_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;tools/dashboard_helpers.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -4701,6 +4896,10 @@
     },
     {
       &quot;path&quot;: &quot;tools/dashboard_k8s_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/dashboard_legacy_datasource_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4776,6 +4975,18 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;tools/dbo11y.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/dbo11y_contract_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/dbo11y_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;tools/docs.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -4801,6 +5012,42 @@
     },
     {
       &quot;path&quot;: &quot;tools/elasticsearch_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/errortracking.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/errortracking_errors.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/errortracking_errors_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/errortracking_heatmaps.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/errortracking_heatmaps_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/errortracking_projects.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/errortracking_projects_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/errortracking_sourcemaps.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/errortracking_sourcemaps_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -5328,6 +5575,26 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;tools/save_chart.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/save_chart_core.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/save_chart_notebook.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/save_chart_notebook_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/save_chart_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;tools/search.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -5436,6 +5703,14 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;tools/tempo_exceptions.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/tempo_exceptions_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;tools/tempo_integration_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -5445,6 +5720,10 @@
     },
     {
       &quot;path&quot;: &quot;tools/tempo_trace_view_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tools/tempo_traceql_filters.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -5708,6 +5987,14 @@
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
     {
+      &quot;path&quot;: &quot;ui/mcp-apps/e2e/specs/viz-screenshots.spec.ts-snapshots/stat-darwin.png&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
+      &quot;path&quot;: &quot;ui/mcp-apps/e2e/specs/viz-screenshots.spec.ts-snapshots/stat-linux.png&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
       &quot;path&quot;: &quot;ui/mcp-apps/e2e/specs/viz-screenshots.spec.ts-snapshots/state-timeline-darwin.png&quot;,
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
@@ -5804,6 +6091,10 @@
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
     {
+      &quot;path&quot;: &quot;ui/mcp-apps/theme.generated.css&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
       &quot;path&quot;: &quot;ui/panel-viewer/dist/mcp-app.html&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -5881,12 +6172,12 @@
     &quot;maxFileBytes&quot;: 1048576
   }
 }</pre></details>
-<h2>Fix first (2 critical/high)</h2>
-<table class="data"><thead><tr><th>Severity</th><th>Rule</th><th>Finding</th><th>Remediation</th></tr></thead><tbody><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">scripts/build-mcpb.mjs:203</code><br><span class="muted">Evidence: </span><code>const child = spawn(command, args, { stdio: &quot;inherit&quot;, ...options });</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-006</code> (LLM06)</td><td>Unfiltered SSRF / Arbitrary Network Egress<br><code class="muted">.claude-plugin/install-binary.mjs:83</code><br><span class="muted">Evidence: </span><code>const response = await fetch(url);</code></td><td>Define an explicit egress domain allowlist and block private IP ranges (127.0.0.1, 10.0.0.0/8, 169.254.169.254).</td></tr></tbody></table>
+<h2>Fix first (3 critical/high)</h2>
+<table class="data"><thead><tr><th>Severity</th><th>Rule</th><th>Finding</th><th>Remediation</th></tr></thead><tbody><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">scripts/build-mcpb.mjs:203</code><br><span class="muted">Evidence: </span><code>const child = spawn(command, args, { stdio: &quot;inherit&quot;, ...options });</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">ui/mcp-apps/harness/vite.config.ts:30</code><br><span class="muted">Evidence: </span><code>const lookup = req.method === 'GET' ? /^\/api\/datasources\/uid\/([^/?]+)$/.exec(req.url ?? '') : null;</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-006</code> (LLM06)</td><td>Unfiltered SSRF / Arbitrary Network Egress<br><code class="muted">.claude-plugin/install-binary.mjs:83</code><br><span class="muted">Evidence: </span><code>const response = await fetch(url);</code></td><td>Define an explicit egress domain allowlist and block private IP ranges (127.0.0.1, 10.0.0.0/8, 169.254.169.254).</td></tr></tbody></table>
 <h2>Permissions</h2>
 <p>Scope: <strong>excessive</strong> · Shell: enabled · Network egress: yes · File deletion: enabled · Human approval: none</p>
 <h2>Provenance</h2>
-<p>License: none detected · Lockfile: no · Security policy: no · Signals: unverified origin</p>
+<p>License: none detected · Lockfile: yes · Security policy: no · Signals: present (documentary, not a safety verdict)</p>
 <div class="callout"><p><strong>Independently scanned by the OpenTrustBench registry</strong> (not self-reported by the project). Static analysis only — no code executed, findings need human triage, counts may include test/example code. <strong>Static snapshot; re-scan before relying on it:</strong> <code>npx @opentrustbench/cli scan https://github.com/grafana/mcp-grafana</code>. Scores move with every upstream commit; pages refresh weekly. <a href="../methodology.html">How scoring works</a>.</p></div>
 </div></main>
 <footer><div class="wrap"><div class="foot-base" style="border-top:none;padding-top:0"><span>© 2026 OpenTrustBench · Apache-2.0 · Built by <a href="https://eulogik.com">Eulogik</a></span><span><a href="../">Home</a> · <a href="./">Registry</a></span></div></div></footer>
