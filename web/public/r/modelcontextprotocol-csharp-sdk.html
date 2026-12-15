@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://opentrustbench.com/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"modelcontextprotocol__csharp-sdk — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of modelcontextprotocol__csharp-sdk: 0 findings (0 critical), permission scope broad.","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/modelcontextprotocol-csharp-sdk.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"modelcontextprotocol__csharp-sdk — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of modelcontextprotocol__csharp-sdk: 0 findings (0 critical), permission scope broad.","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/modelcontextprotocol-csharp-sdk.html"}]}</script>
 <link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body data-scan="2026-12-07">
+<body data-scan="2026-12-15">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="nav-inner">
 <a class="brand" href="../"><span class="brand-mark">O</span>OpenTrustBench</a>
@@ -33,12 +33,12 @@
 <p class="eyebrow">Trust Card · Static snapshot</p>
 <h1>modelcontextprotocol__csharp-sdk <span class="grade ">U</span></h1>
 <p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 0 findings (0 critical) · scope broad · Not ranked: insufficient static coverage.</p>
-<p class="muted">Scanned 2026-12-07 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream modelcontextprotocol/csharp-sdk @ 77d62a9 (2026-12-03)</p>
+<p class="muted">Scanned 2026-12-15 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream modelcontextprotocol/csharp-sdk @ 5b77c2a (2026-12-09)</p>
 <h2>Score breakdown</h2>
 <p>No numeric score or breakdown: insufficient static coverage. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <p class="muted">Insufficient static coverage: Unsupported source present. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <h2>Coverage: limited</h2>
-<p>Static-heuristic scope: 52 analyzed / 974 discovered files; 835 unsupported source files; 923 excluded; 0 read errors; 0 truncations. This is not a semantic coverage percentage or proof of safety.</p>
+<p>Static-heuristic scope: 52 analyzed / 984 discovered files; 842 unsupported source files; 933 excluded; 0 read errors; 0 truncations. This is not a semantic coverage percentage or proof of safety.</p>
 <ul><li>Unsupported source present</li><li>Coverage describes the files read and regex rules applied, not semantic, runtime, or dependency coverage.</li><li>Supported code is JavaScript, TypeScript, and Python; JSON/YAML receive only the credential rule.</li><li>Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.</li><li>Ignored directories, declarations, and non-implementation assets are outside rule scope.</li></ul>
 <details><summary>File coverage, applied rules and scan limits</summary><pre>{
   &quot;mode&quot;: &quot;static-heuristic&quot;,
@@ -52,7 +52,7 @@
     &quot;Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.&quot;,
     &quot;Ignored directories, declarations, and non-implementation assets are outside rule scope.&quot;
   ],
-  &quot;discoveredFiles&quot;: 974,
+  &quot;discoveredFiles&quot;: 984,
   &quot;analyzedFiles&quot;: [
     {
       &quot;path&quot;: &quot;.config/dotnet-tools.json&quot;,
@@ -391,16 +391,16 @@
       ]
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Properties/launchSettings.json&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Http/Properties/launchSettings.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 559,
+      &quot;bytes&quot;: 557,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
       ]
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/appsettings.Development.json&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Http/appsettings.Development.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
       &quot;bytes&quot;: 119,
       &quot;nonEmpty&quot;: true,
@@ -409,7 +409,7 @@
       ]
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/appsettings.json&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Http/appsettings.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
       &quot;bytes&quot;: 166,
       &quot;nonEmpty&quot;: true,
@@ -631,22 +631,26 @@
     &quot;samples/AspNetCoreMcpServer/Tools/WeatherTools.cs&quot;,
     &quot;samples/ChatWithTools/ChatWithTools.csproj&quot;,
     &quot;samples/ChatWithTools/Program.cs&quot;,
-    &quot;samples/EverythingServer/EverythingServer.csproj&quot;,
-    &quot;samples/EverythingServer/EverythingServer.http&quot;,
-    &quot;samples/EverythingServer/LoggingUpdateMessageSender.cs&quot;,
-    &quot;samples/EverythingServer/Program.cs&quot;,
-    &quot;samples/EverythingServer/Prompts/ComplexPromptType.cs&quot;,
-    &quot;samples/EverythingServer/Prompts/SimplePromptType.cs&quot;,
-    &quot;samples/EverythingServer/ResourceGenerator.cs&quot;,
-    &quot;samples/EverythingServer/Resources/SimpleResourceType.cs&quot;,
-    &quot;samples/EverythingServer/SubscriptionMessageSender.cs&quot;,
-    &quot;samples/EverythingServer/Tools/AddTool.cs&quot;,
-    &quot;samples/EverythingServer/Tools/AnnotatedMessageTool.cs&quot;,
-    &quot;samples/EverythingServer/Tools/EchoTool.cs&quot;,
-    &quot;samples/EverythingServer/Tools/LongRunningTool.cs&quot;,
-    &quot;samples/EverythingServer/Tools/PrintEnvTool.cs&quot;,
-    &quot;samples/EverythingServer/Tools/SampleLlmTool.cs&quot;,
-    &quot;samples/EverythingServer/Tools/TinyImageTool.cs&quot;,
+    &quot;samples/EverythingServer.Core/EverythingServer.Core.csproj&quot;,
+    &quot;samples/EverythingServer.Core/EverythingServerExtensions.cs&quot;,
+    &quot;samples/EverythingServer.Core/LoggingUpdateMessageSender.cs&quot;,
+    &quot;samples/EverythingServer.Core/Prompts/ComplexPromptType.cs&quot;,
+    &quot;samples/EverythingServer.Core/Prompts/SimplePromptType.cs&quot;,
+    &quot;samples/EverythingServer.Core/ResourceGenerator.cs&quot;,
+    &quot;samples/EverythingServer.Core/Resources/SimpleResourceType.cs&quot;,
+    &quot;samples/EverythingServer.Core/SubscriptionMessageSender.cs&quot;,
+    &quot;samples/EverythingServer.Core/Tools/AddTool.cs&quot;,
+    &quot;samples/EverythingServer.Core/Tools/AnnotatedMessageTool.cs&quot;,
+    &quot;samples/EverythingServer.Core/Tools/EchoTool.cs&quot;,
+    &quot;samples/EverythingServer.Core/Tools/LongRunningTool.cs&quot;,
+    &quot;samples/EverythingServer.Core/Tools/PrintEnvTool.cs&quot;,
+    &quot;samples/EverythingServer.Core/Tools/SampleLlmTool.cs&quot;,
+    &quot;samples/EverythingServer.Core/Tools/TinyImageTool.cs&quot;,
+    &quot;samples/EverythingServer.Http/EverythingServer.Http.csproj&quot;,
+    &quot;samples/EverythingServer.Http/EverythingServer.http&quot;,
+    &quot;samples/EverythingServer.Http/Program.cs&quot;,
+    &quot;samples/EverythingServer.Stdio/EverythingServer.Stdio.csproj&quot;,
+    &quot;samples/EverythingServer.Stdio/Program.cs&quot;,
     &quot;samples/FileBasedMcpServer/Program.cs&quot;,
     &quot;samples/InMemoryTransport/InMemoryTransport.csproj&quot;,
     &quot;samples/InMemoryTransport/Program.cs&quot;,
@@ -1345,6 +1349,8 @@
     &quot;tests/ModelContextProtocol.Tests/Protocol/UrlElicitationTests.cs&quot;,
     &quot;tests/ModelContextProtocol.Tests/RequestOptionsTests.cs&quot;,
     &quot;tests/ModelContextProtocol.Tests/Samples/DatabaseStyleSkillsHandlersTests.cs&quot;,
+    &quot;tests/ModelContextProtocol.Tests/Samples/EverythingServerListenFilterTests.cs&quot;,
+    &quot;tests/ModelContextProtocol.Tests/Samples/EverythingServerSubscriptionTests.cs&quot;,
     &quot;tests/ModelContextProtocol.Tests/Samples/SkillsClientFrontmatterReaderTests.cs&quot;,
     &quot;tests/ModelContextProtocol.Tests/Server/CallToolFilterMixingTests.cs&quot;,
     &quot;tests/ModelContextProtocol.Tests/Server/CustomRequestHandlerCollisionTests.cs&quot;,
@@ -1413,6 +1419,7 @@
     &quot;tests/ModelContextProtocol.Tests/Server/TaskPollStuckDetectorTests.cs&quot;,
     &quot;tests/ModelContextProtocol.Tests/Server/TaskProtocolGatingTests.cs&quot;,
     &quot;tests/ModelContextProtocol.Tests/Server/TaskStoreOrphanedTaskTests.cs&quot;,
+    &quot;tests/ModelContextProtocol.Tests/Server/UnreadablePeerJsonTests.cs&quot;,
     &quot;tests/ModelContextProtocol.Tests/StdioServerIntegrationTests.cs&quot;,
     &quot;tests/ModelContextProtocol.Tests/TestAttributes.cs&quot;,
     &quot;tests/ModelContextProtocol.Tests/Transport/HttpClientTransportAutoDetectTests.cs&quot;,
@@ -1877,68 +1884,96 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/EverythingServer.csproj&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/EverythingServer.Core.csproj&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/EverythingServer.http&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/EverythingServerExtensions.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/LoggingUpdateMessageSender.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/LoggingUpdateMessageSender.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Program.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/Prompts/ComplexPromptType.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Prompts/ComplexPromptType.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/Prompts/SimplePromptType.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Prompts/SimplePromptType.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/README.md&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/ResourceGenerator.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/ResourceGenerator.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/Resources/SimpleResourceType.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Resources/SimpleResourceType.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/SubscriptionMessageSender.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/SubscriptionMessageSender.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/Tools/AddTool.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Tools/AddTool.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/Tools/AnnotatedMessageTool.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Tools/AnnotatedMessageTool.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/Tools/EchoTool.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Tools/EchoTool.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/Tools/LongRunningTool.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Tools/LongRunningTool.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/Tools/PrintEnvTool.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Tools/PrintEnvTool.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/Tools/SampleLlmTool.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Tools/SampleLlmTool.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Core/Tools/TinyImageTool.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
-      &quot;path&quot;: &quot;samples/EverythingServer/Tools/TinyImageTool.cs&quot;,
+      &quot;path&quot;: &quot;samples/EverythingServer.Http/EverythingServer.Http.csproj&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;samples/EverythingServer.Http/EverythingServer.http&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;samples/EverythingServer.Http/Program.cs&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;samples/EverythingServer.Http/README.md&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
+      &quot;path&quot;: &quot;samples/EverythingServer.Stdio/EverythingServer.Stdio.csproj&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;samples/EverythingServer.Stdio/Program.cs&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;samples/EverythingServer.Stdio/README.md&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
     {
       &quot;path&quot;: &quot;samples/FileBasedMcpServer/Program.cs&quot;,
@@ -4809,6 +4844,14 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;tests/ModelContextProtocol.Tests/Samples/EverythingServerListenFilterTests.cs&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tests/ModelContextProtocol.Tests/Samples/EverythingServerSubscriptionTests.cs&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;tests/ModelContextProtocol.Tests/Samples/SkillsClientFrontmatterReaderTests.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -5078,6 +5121,10 @@
     },
     {
       &quot;path&quot;: &quot;tests/ModelContextProtocol.Tests/Server/TaskStoreOrphanedTaskTests.cs&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;tests/ModelContextProtocol.Tests/Server/UnreadablePeerJsonTests.cs&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {

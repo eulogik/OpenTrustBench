@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://opentrustbench.com/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"github__github-mcp-server — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of github__github-mcp-server: 0 findings (0 critical), permission scope moderate.","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/github-github-mcp-server.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"github__github-mcp-server — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of github__github-mcp-server: 0 findings (0 critical), permission scope moderate.","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/github-github-mcp-server.html"}]}</script>
 <link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body data-scan="2026-12-07">
+<body data-scan="2026-12-15">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="nav-inner">
 <a class="brand" href="../"><span class="brand-mark">O</span>OpenTrustBench</a>
@@ -33,12 +33,12 @@
 <p class="eyebrow">Trust Card · Static snapshot</p>
 <h1>github__github-mcp-server <span class="grade ">U</span></h1>
 <p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 0 findings (0 critical) · scope moderate · Not ranked: insufficient static coverage.</p>
-<p class="muted">Scanned 2026-12-07 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream github/github-mcp-server @ 0f01201 (2026-12-04)</p>
+<p class="muted">Scanned 2026-12-15 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream github/github-mcp-server @ 0395fa5 (2026-12-14)</p>
 <h2>Score breakdown</h2>
 <p>No numeric score or breakdown: insufficient static coverage. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <p class="muted">Insufficient static coverage: Unsupported source present. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <h2>Coverage: limited</h2>
-<p>Static-heuristic scope: 42 analyzed / 751 discovered files; 370 unsupported source files; 710 excluded; 0 read errors; 0 truncations. This is not a semantic coverage percentage or proof of safety.</p>
+<p>Static-heuristic scope: 43 analyzed / 764 discovered files; 375 unsupported source files; 722 excluded; 0 read errors; 0 truncations. This is not a semantic coverage percentage or proof of safety.</p>
 <ul><li>Unsupported source present</li><li>Coverage describes the files read and regex rules applied, not semantic, runtime, or dependency coverage.</li><li>Supported code is JavaScript, TypeScript, and Python; JSON/YAML receive only the credential rule.</li><li>Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.</li><li>Ignored directories, declarations, and non-implementation assets are outside rule scope.</li></ul>
 <details><summary>File coverage, applied rules and scan limits</summary><pre>{
   &quot;mode&quot;: &quot;static-heuristic&quot;,
@@ -52,7 +52,7 @@
     &quot;Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.&quot;,
     &quot;Ignored directories, declarations, and non-implementation assets are outside rule scope.&quot;
   ],
-  &quot;discoveredFiles&quot;: 751,
+  &quot;discoveredFiles&quot;: 764,
   &quot;analyzedFiles&quot;: [
     {
       &quot;path&quot;: &quot;.gemini-plugin/mcp.json&quot;,
@@ -84,7 +84,7 @@
     {
       &quot;path&quot;: &quot;.github/aw/actions-lock.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 199,
+      &quot;bytes&quot;: 360,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -341,7 +341,7 @@
     {
       &quot;path&quot;: &quot;ui/src/apps/issue-write/App.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 64076,
+      &quot;bytes&quot;: 65604,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -451,9 +451,25 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;ui/src/lib/toolResult.test.ts&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 1772,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;ui/src/lib/toolResult.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 1438,
+      &quot;bytes&quot;: 2107,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -585,6 +601,8 @@
     &quot;pkg/github/actions_minimal_test.go&quot;,
     &quot;pkg/github/actions_test.go&quot;,
     &quot;pkg/github/actions_types.go&quot;,
+    &quot;pkg/github/agent_automation_groups.go&quot;,
+    &quot;pkg/github/agent_automation_groups_test.go&quot;,
     &quot;pkg/github/agent_automations.go&quot;,
     &quot;pkg/github/agent_automations_test.go&quot;,
     &quot;pkg/github/code_quality.go&quot;,
@@ -598,6 +616,8 @@
     &quot;pkg/github/context_tools.go&quot;,
     &quot;pkg/github/context_tools_test.go&quot;,
     &quot;pkg/github/copilot.go&quot;,
+    &quot;pkg/github/copilot_task_status.go&quot;,
+    &quot;pkg/github/copilot_task_status_test.go&quot;,
     &quot;pkg/github/copilot_test.go&quot;,
     &quot;pkg/github/csv_output.go&quot;,
     &quot;pkg/github/csv_output_test.go&quot;,
@@ -641,6 +661,7 @@
     &quot;pkg/github/issue_dependencies_test.go&quot;,
     &quot;pkg/github/issue_fields.go&quot;,
     &quot;pkg/github/issue_fields_test.go&quot;,
+    &quot;pkg/github/issue_status.go&quot;,
     &quot;pkg/github/issue_tool_types.go&quot;,
     &quot;pkg/github/issues.go&quot;,
     &quot;pkg/github/issues_delete_test.go&quot;,
@@ -1334,6 +1355,10 @@
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
     {
+      &quot;path&quot;: &quot;pkg/github/__toolsnaps__/add_automation_to_group.snap&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
       &quot;path&quot;: &quot;pkg/github/__toolsnaps__/add_comment_to_pending_review.snap&quot;,
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
@@ -1375,6 +1400,10 @@
     },
     {
       &quot;path&quot;: &quot;pkg/github/__toolsnaps__/create_automation.snap&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/__toolsnaps__/create_automation_group.snap&quot;,
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
     {
@@ -1458,6 +1487,10 @@
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
     {
+      &quot;path&quot;: &quot;pkg/github/__toolsnaps__/get_automation_group.snap&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
       &quot;path&quot;: &quot;pkg/github/__toolsnaps__/get_automation_revision.snap&quot;,
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
@@ -1475,6 +1508,10 @@
     },
     {
       &quot;path&quot;: &quot;pkg/github/__toolsnaps__/get_commit.snap&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/__toolsnaps__/get_copilot_task_status.snap&quot;,
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
     {
@@ -1591,6 +1628,10 @@
     },
     {
       &quot;path&quot;: &quot;pkg/github/__toolsnaps__/label_write.snap&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/__toolsnaps__/list_automation_groups.snap&quot;,
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
     {
@@ -1762,6 +1803,10 @@
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
     {
+      &quot;path&quot;: &quot;pkg/github/__toolsnaps__/remove_automation_from_group.snap&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
       &quot;path&quot;: &quot;pkg/github/__toolsnaps__/remove_issue_comment_reaction.snap&quot;,
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
@@ -1922,6 +1967,10 @@
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
     {
+      &quot;path&quot;: &quot;pkg/github/__toolsnaps__/update_issue_status.snap&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
       &quot;path&quot;: &quot;pkg/github/__toolsnaps__/update_issue_title.snap&quot;,
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
     },
@@ -1974,6 +2023,14 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;pkg/github/agent_automation_groups.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/agent_automation_groups_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;pkg/github/agent_automations.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -2023,6 +2080,14 @@
     },
     {
       &quot;path&quot;: &quot;pkg/github/copilot.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/copilot_task_status.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/copilot_task_status_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -2195,6 +2260,10 @@
     },
     {
       &quot;path&quot;: &quot;pkg/github/issue_fields_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/issue_status.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {

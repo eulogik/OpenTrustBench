@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://opentrustbench.com/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"manusa__kubernetes-mcp-server — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of manusa__kubernetes-mcp-server: 1 findings (1 critical), permission scope excessive.","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/manusa-kubernetes-mcp-server.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"manusa__kubernetes-mcp-server — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of manusa__kubernetes-mcp-server: 1 findings (1 critical), permission scope excessive.","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/manusa-kubernetes-mcp-server.html"}]}</script>
 <link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body data-scan="2026-12-07">
+<body data-scan="2026-12-15">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="nav-inner">
 <a class="brand" href="../"><span class="brand-mark">O</span>OpenTrustBench</a>
@@ -33,12 +33,12 @@
 <p class="eyebrow">Trust Card · Static snapshot</p>
 <h1>manusa__kubernetes-mcp-server <span class="grade ">U</span></h1>
 <p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 1 findings (1 critical) · scope excessive · Not ranked: insufficient static coverage.</p>
-<p class="muted">Scanned 2026-12-07 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream manusa/kubernetes-mcp-server @ a415dfb (2026-12-07)</p>
+<p class="muted">Scanned 2026-12-15 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream manusa/kubernetes-mcp-server @ 03b16ca (2026-12-14)</p>
 <h2>Score breakdown</h2>
 <p>No numeric score or breakdown: insufficient static coverage. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <p class="muted">Insufficient static coverage: Unsupported source present; Symlinks or special files were not examined. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <h2>Coverage: limited</h2>
-<p>Static-heuristic scope: 370 analyzed / 1125 discovered files; 685 unsupported source files; 878 excluded; 0 read errors; 0 truncations. This is not a semantic coverage percentage or proof of safety.</p>
+<p>Static-heuristic scope: 374 analyzed / 1135 discovered files; 691 unsupported source files; 884 excluded; 0 read errors; 0 truncations. This is not a semantic coverage percentage or proof of safety.</p>
 <ul><li>Unsupported source present</li><li>Symlinks or special files were not examined</li><li>Coverage describes the files read and regex rules applied, not semantic, runtime, or dependency coverage.</li><li>Supported code is JavaScript, TypeScript, and Python; JSON/YAML receive only the credential rule.</li><li>Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.</li><li>Ignored directories, declarations, and non-implementation assets are outside rule scope.</li></ul>
 <details><summary>File coverage, applied rules and scan limits</summary><pre>{
   &quot;mode&quot;: &quot;static-heuristic&quot;,
@@ -53,7 +53,7 @@
     &quot;Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.&quot;,
     &quot;Ignored directories, declarations, and non-implementation assets are outside rule scope.&quot;
   ],
-  &quot;discoveredFiles&quot;: 1125,
+  &quot;discoveredFiles&quot;: 1135,
   &quot;analyzedFiles&quot;: [
     {
       &quot;path&quot;: &quot;.github/dependabot.yml&quot;,
@@ -130,7 +130,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/e2e.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 1004,
+      &quot;bytes&quot;: 1709,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -263,6 +263,15 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;charts/kubernetes-mcp-server/ci/metrics-sidecar-test-values.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 1089,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;charts/kubernetes-mcp-server/ci/netobserv-openshift-values.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
       &quot;bytes&quot;: 383,
@@ -337,7 +346,7 @@
     {
       &quot;path&quot;: &quot;charts/kubernetes-mcp-server/templates/deployment.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 4509,
+      &quot;bytes&quot;: 4695,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -356,6 +365,15 @@
       &quot;path&quot;: &quot;charts/kubernetes-mcp-server/templates/ingress.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
       &quot;bytes&quot;: 1172,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;charts/kubernetes-mcp-server/templates/metrics-service.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 925,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -382,7 +400,7 @@
     {
       &quot;path&quot;: &quot;charts/kubernetes-mcp-server/templates/service.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 734,
+      &quot;bytes&quot;: 832,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -400,7 +418,7 @@
     {
       &quot;path&quot;: &quot;charts/kubernetes-mcp-server/templates/servicemonitor.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 1574,
+      &quot;bytes&quot;: 1892,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -409,7 +427,7 @@
     {
       &quot;path&quot;: &quot;charts/kubernetes-mcp-server/values.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 11937,
+      &quot;bytes&quot;: 13125,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -443,6 +461,24 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;dev/config/keycloak/keycloak-nodeport.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 481,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;dev/config/keycloak/rbac-spoke.yaml&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 1391,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;dev/config/keycloak/rbac.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
       &quot;bytes&quot;: 1444,
@@ -454,7 +490,7 @@
     {
       &quot;path&quot;: &quot;dev/config/keycloak/realm-import.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 8905,
+      &quot;bytes&quot;: 10538,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -580,7 +616,7 @@
     {
       &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-latest/agent.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 119,
+      &quot;bytes&quot;: 121,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -589,7 +625,7 @@
     {
       &quot;path&quot;: &quot;evals/core-eval-testing/builtin-claude-sonnet-previous/agent.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 132,
+      &quot;bytes&quot;: 121,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -598,7 +634,7 @@
     {
       &quot;path&quot;: &quot;evals/core-eval-testing/builtin-gemini-flash-latest/agent.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 116,
+      &quot;bytes&quot;: 117,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -3024,7 +3060,7 @@
     {
       &quot;path&quot;: &quot;pkg/mcp/testdata/toolsets-helm-tools.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 4568,
+      &quot;bytes&quot;: 4565,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -3087,7 +3123,7 @@
     {
       &quot;path&quot;: &quot;pkg/mcp/testdata/toolsets-observability-otelcol-tools.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 9141,
+      &quot;bytes&quot;: 9287,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -3710,6 +3746,8 @@
     &quot;pkg/kubernetes/core.go&quot;,
     &quot;pkg/kubernetes/events.go&quot;,
     &quot;pkg/kubernetes/impersonate_roundtripper.go&quot;,
+    &quot;pkg/kubernetes/kubeconfig_config.go&quot;,
+    &quot;pkg/kubernetes/kubeconfig_config_test.go&quot;,
     &quot;pkg/kubernetes/kubernetes.go&quot;,
     &quot;pkg/kubernetes/kubernetes_close_test.go&quot;,
     &quot;pkg/kubernetes/kubernetes_derived_test.go&quot;,
@@ -3727,6 +3765,7 @@
     &quot;pkg/kubernetes/provider_inspector_test.go&quot;,
     &quot;pkg/kubernetes/provider_kubeconfig.go&quot;,
     &quot;pkg/kubernetes/provider_kubeconfig_test.go&quot;,
+    &quot;pkg/kubernetes/provider_kubeconfig_token_exchange_test.go&quot;,
     &quot;pkg/kubernetes/provider_registry.go&quot;,
     &quot;pkg/kubernetes/provider_registry_test.go&quot;,
     &quot;pkg/kubernetes/provider_reloader_test.go&quot;,
@@ -3739,6 +3778,7 @@
     &quot;pkg/kubernetes/rbac_validator.go&quot;,
     &quot;pkg/kubernetes/rbac_validator_test.go&quot;,
     &quot;pkg/kubernetes/resources.go&quot;,
+    &quot;pkg/kubernetes/resources_list_access_review_test.go&quot;,
     &quot;pkg/kubernetes/resources_test.go&quot;,
     &quot;pkg/kubernetes/responselimit.go&quot;,
     &quot;pkg/kubernetes/responselimit_test.go&quot;,
@@ -3902,6 +3942,7 @@
     &quot;pkg/obs/openshift/resolver_test.go&quot;,
     &quot;pkg/obs/openshift/route.go&quot;,
     &quot;pkg/obs/openshift/types.go&quot;,
+    &quot;pkg/obs/toolcfg/namespaces.go&quot;,
     &quot;pkg/obs/toolcfg/params.go&quot;,
     &quot;pkg/obs/tools/common.go&quot;,
     &quot;pkg/obs/traces/discovery/discovery.go&quot;,
@@ -4122,6 +4163,7 @@
     &quot;test/e2e/helpers_unit_test.go&quot;,
     &quot;test/e2e/keycloak_test.go&quot;,
     &quot;test/e2e/kuadrant_test.go&quot;,
+    &quot;test/e2e/multicluster_test.go&quot;,
     &quot;test/e2e/netobserv_helpers.go&quot;,
     &quot;test/e2e/netobserv_test.go&quot;,
     &quot;test/e2e/oauth_flows_test.go&quot;,
@@ -5926,6 +5968,14 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;pkg/kubernetes/kubeconfig_config.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/kubernetes/kubeconfig_config_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;pkg/kubernetes/kubernetes.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -5994,6 +6044,10 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;pkg/kubernetes/provider_kubeconfig_token_exchange_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;pkg/kubernetes/provider_registry.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -6039,6 +6093,10 @@
     },
     {
       &quot;path&quot;: &quot;pkg/kubernetes/resources.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/kubernetes/resources_list_access_review_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -6703,6 +6761,10 @@
     },
     {
       &quot;path&quot;: &quot;pkg/obs/openshift/types.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/obs/toolcfg/namespaces.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -7591,6 +7653,10 @@
     },
     {
       &quot;path&quot;: &quot;test/e2e/kuadrant_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;test/e2e/multicluster_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {

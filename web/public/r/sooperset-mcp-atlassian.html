@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://opentrustbench.com/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"sooperset__mcp-atlassian — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of sooperset__mcp-atlassian: 4 findings (3 critical), permission scope broad.","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/sooperset-mcp-atlassian.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"sooperset__mcp-atlassian — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of sooperset__mcp-atlassian: 4 findings (3 critical), permission scope broad.","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/sooperset-mcp-atlassian.html"}]}</script>
 <link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body data-scan="2026-12-07">
+<body data-scan="2026-12-15">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="nav-inner">
 <a class="brand" href="../"><span class="brand-mark">O</span>OpenTrustBench</a>
@@ -33,12 +33,12 @@
 <p class="eyebrow">Trust Card · Static snapshot</p>
 <h1>sooperset__mcp-atlassian <span class="grade ">U</span></h1>
 <p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 4 findings (3 critical) · scope broad · Not ranked: insufficient static coverage.</p>
-<p class="muted">Scanned 2026-12-07 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream sooperset/mcp-atlassian @ 29518e3 (2026-11-23)</p>
+<p class="muted">Scanned 2026-12-15 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream sooperset/mcp-atlassian @ e6a11a5 (2026-12-13)</p>
 <h2>Score breakdown</h2>
 <p>No numeric score or breakdown: insufficient static coverage. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <p class="muted">Insufficient static coverage: Unsupported source present. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <h2>Coverage: limited</h2>
-<p>Static-heuristic scope: 379 analyzed / 440 discovered files; 42 unsupported source files; 62 excluded; 0 read errors; 0 truncations. This is not a semantic coverage percentage or proof of safety.</p>
+<p>Static-heuristic scope: 383 analyzed / 444 discovered files; 42 unsupported source files; 62 excluded; 0 read errors; 0 truncations. This is not a semantic coverage percentage or proof of safety.</p>
 <ul><li>Unsupported source present</li><li>Coverage describes the files read and regex rules applied, not semantic, runtime, or dependency coverage.</li><li>Supported code is JavaScript, TypeScript, and Python; JSON/YAML receive only the credential rule.</li><li>Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.</li><li>Ignored directories, declarations, and non-implementation assets are outside rule scope.</li></ul>
 <details><summary>File coverage, applied rules and scan limits</summary><pre>{
   &quot;mode&quot;: &quot;static-heuristic&quot;,
@@ -52,7 +52,7 @@
     &quot;Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.&quot;,
     &quot;Ignored directories, declarations, and non-implementation assets are outside rule scope.&quot;
   ],
-  &quot;discoveredFiles&quot;: 440,
+  &quot;discoveredFiles&quot;: 444,
   &quot;analyzedFiles&quot;: [
     {
       &quot;path&quot;: &quot;.claude/settings.json&quot;,
@@ -156,7 +156,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/tests.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 1177,
+      &quot;bytes&quot;: 1687,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -399,7 +399,7 @@
     {
       &quot;path&quot;: &quot;docs/_overrides/jira_add_comment.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 1069,
+      &quot;bytes&quot;: 1567,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -435,7 +435,7 @@
     {
       &quot;path&quot;: &quot;docs/_overrides/jira_download_attachments.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 159,
+      &quot;bytes&quot;: 539,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -588,7 +588,7 @@
     {
       &quot;path&quot;: &quot;helm/templates/deployment.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 13460,
+      &quot;bytes&quot;: 13765,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -660,7 +660,7 @@
     {
       &quot;path&quot;: &quot;helm/values.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 5870,
+      &quot;bytes&quot;: 6909,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -758,7 +758,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/confluence/analytics.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5657,
+      &quot;bytes&quot;: 5801,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -774,7 +774,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/confluence/attachments.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 39404,
+      &quot;bytes&quot;: 43903,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -806,7 +806,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/confluence/comments.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 27137,
+      &quot;bytes&quot;: 28677,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -854,7 +854,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/confluence/labels.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3342,
+      &quot;bytes&quot;: 3446,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -870,7 +870,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/confluence/pages.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 76143,
+      &quot;bytes&quot;: 77508,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -886,7 +886,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/confluence/permissions.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5233,
+      &quot;bytes&quot;: 5315,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -918,7 +918,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/confluence/restrictions.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 6477,
+      &quot;bytes&quot;: 6563,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1030,7 +1030,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/confluence/v2_adapter.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 75528,
+      &quot;bytes&quot;: 78207,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1078,7 +1078,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/attachments.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 24670,
+      &quot;bytes&quot;: 35299,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1110,7 +1110,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/client.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 24909,
+      &quot;bytes&quot;: 24923,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1126,7 +1126,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/comments.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 31632,
+      &quot;bytes&quot;: 33533,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1142,7 +1142,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/config.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 18646,
+      &quot;bytes&quot;: 18623,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1158,7 +1158,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/constants.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 6434,
+      &quot;bytes&quot;: 6845,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1174,7 +1174,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/customer_requests.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 31165,
+      &quot;bytes&quot;: 31235,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1190,7 +1190,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/development.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 20896,
+      &quot;bytes&quot;: 20948,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1206,7 +1206,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/epics.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 61952,
+      &quot;bytes&quot;: 62807,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1222,7 +1222,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/field_options.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 8098,
+      &quot;bytes&quot;: 8126,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1238,7 +1238,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/fields.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 32852,
+      &quot;bytes&quot;: 32935,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1270,7 +1270,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/forms.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7816,
+      &quot;bytes&quot;: 8056,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1318,7 +1318,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/issues.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 91525,
+      &quot;bytes&quot;: 92378,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1334,7 +1334,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/links.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 11542,
+      &quot;bytes&quot;: 11636,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1350,7 +1350,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/metrics.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 14317,
+      &quot;bytes&quot;: 14552,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1366,7 +1366,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/project_analysis.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 12269,
+      &quot;bytes&quot;: 12481,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1382,7 +1382,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/projects.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 25821,
+      &quot;bytes&quot;: 26067,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1430,7 +1430,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/scope.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 26141,
+      &quot;bytes&quot;: 27116,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1446,7 +1446,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/search.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 13789,
+      &quot;bytes&quot;: 13841,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1478,7 +1478,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/sprints.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7431,
+      &quot;bytes&quot;: 7511,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1494,7 +1494,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/transitions.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 25130,
+      &quot;bytes&quot;: 25224,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1526,7 +1526,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/utils.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4634,
+      &quot;bytes&quot;: 5836,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1542,7 +1542,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/watchers.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3091,
+      &quot;bytes&quot;: 3193,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1558,7 +1558,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/jira/worklog.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 10502,
+      &quot;bytes&quot;: 10642,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1782,7 +1782,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/models/jira/adf.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 33837,
+      &quot;bytes&quot;: 38173,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2070,7 +2070,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/preprocessing/base.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 56530,
+      &quot;bytes&quot;: 58228,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2086,7 +2086,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/preprocessing/confluence.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 50993,
+      &quot;bytes&quot;: 60749,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2102,7 +2102,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/preprocessing/jira.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 43516,
+      &quot;bytes&quot;: 44651,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2150,7 +2150,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/servers/client_storage.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5541,
+      &quot;bytes&quot;: 10356,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2166,7 +2166,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/servers/confluence.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 114551,
+      &quot;bytes&quot;: 114615,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2198,7 +2198,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/servers/dependencies.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 48299,
+      &quot;bytes&quot;: 48328,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2246,7 +2246,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/servers/jira.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 174787,
+      &quot;bytes&quot;: 180176,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2262,7 +2262,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/servers/main.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 51352,
+      &quot;bytes&quot;: 51758,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2294,7 +2294,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/servers/scope_guard.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 14549,
+      &quot;bytes&quot;: 14576,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2406,7 +2406,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/utils/http.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 48900,
+      &quot;bytes&quot;: 49619,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2422,7 +2422,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/utils/io.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 12418,
+      &quot;bytes&quot;: 15303,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2438,7 +2438,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/utils/lifecycle.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4559,
+      &quot;bytes&quot;: 4722,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2468,9 +2468,25 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;src/mcp_atlassian/utils/markdown.py&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 1335,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;src/mcp_atlassian/utils/media.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7120,
+      &quot;bytes&quot;: 8885,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2486,7 +2502,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/utils/oauth.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 28307,
+      &quot;bytes&quot;: 30591,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2582,7 +2598,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/utils/ssrf_adapter.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 18326,
+      &quot;bytes&quot;: 18577,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2662,7 +2678,7 @@
     {
       &quot;path&quot;: &quot;src/mcp_atlassian/utils/urls.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 12135,
+      &quot;bytes&quot;: 12403,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2710,7 +2726,7 @@
     {
       &quot;path&quot;: &quot;tests/conftest.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 11409,
+      &quot;bytes&quot;: 12220,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3327,7 +3343,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/confluence/test_attachments.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 96646,
+      &quot;bytes&quot;: 112088,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3375,7 +3391,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/confluence/test_comments.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 65264,
+      &quot;bytes&quot;: 68947,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3455,7 +3471,23 @@
     {
       &quot;path&quot;: &quot;tests/unit/confluence/test_pages.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 169221,
+      &quot;bytes&quot;: 171085,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;tests/unit/confluence/test_path_id_encoding.py&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 11344,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3599,7 +3631,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/confluence/test_v2_adapter.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 49831,
+      &quot;bytes&quot;: 52161,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3647,7 +3679,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/jira/test_attachments.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 72510,
+      &quot;bytes&quot;: 98445,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3711,7 +3743,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/jira/test_comments.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 69649,
+      &quot;bytes&quot;: 78271,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3807,7 +3839,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/jira/test_epics.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 67212,
+      &quot;bytes&quot;: 69332,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3919,7 +3951,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/jira/test_issues.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 127326,
+      &quot;bytes&quot;: 128044,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3951,7 +3983,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/jira/test_jql_utils.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5933,
+      &quot;bytes&quot;: 7431,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3983,7 +4015,23 @@
     {
       &quot;path&quot;: &quot;tests/unit/jira/test_metrics.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 12826,
+      &quot;bytes&quot;: 14168,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;tests/unit/jira/test_path_id_encoding.py&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 15201,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3999,7 +4047,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/jira/test_project_analysis.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 13685,
+      &quot;bytes&quot;: 14769,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4015,7 +4063,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/jira/test_projects.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 44419,
+      &quot;bytes&quot;: 45603,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4063,7 +4111,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/jira/test_scope.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 47391,
+      &quot;bytes&quot;: 49261,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4079,7 +4127,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/jira/test_search.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 53214,
+      &quot;bytes&quot;: 53529,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4223,7 +4271,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/models/test_adf.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 52820,
+      &quot;bytes&quot;: 64949,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4511,7 +4559,23 @@
     {
       &quot;path&quot;: &quot;tests/unit/preprocessing/test_content_processing.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 39130,
+      &quot;bytes&quot;: 45334,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;tests/unit/preprocessing/test_conversion_growth.py&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 1447,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4527,7 +4591,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/preprocessing/test_linear_time.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 34691,
+      &quot;bytes&quot;: 40228,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4559,7 +4623,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/preprocessing/test_preprocessing.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 79025,
+      &quot;bytes&quot;: 81580,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4607,7 +4671,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/servers/test_client_storage.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 6271,
+      &quot;bytes&quot;: 14288,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4623,7 +4687,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/servers/test_confluence_server.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 73828,
+      &quot;bytes&quot;: 74074,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4687,7 +4751,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/servers/test_dependencies.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 141546,
+      &quot;bytes&quot;: 141656,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4783,7 +4847,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/servers/test_jira_server.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 186212,
+      &quot;bytes&quot;: 196482,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4831,7 +4895,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/servers/test_oauth_proxy_build.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 15705,
+      &quot;bytes&quot;: 17070,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4895,7 +4959,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/servers/test_scope_guard.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 18906,
+      &quot;bytes&quot;: 21545,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4943,7 +5007,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/servers/test_transport_lifecycle.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 10769,
+      &quot;bytes&quot;: 10830,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -5247,7 +5311,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/utils/test_io.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 17318,
+      &quot;bytes&quot;: 24586,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -5263,7 +5327,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/utils/test_lifecycle.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 8641,
+      &quot;bytes&quot;: 11029,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -5327,7 +5391,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/utils/test_oauth.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 53053,
+      &quot;bytes&quot;: 58298,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -5439,7 +5503,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/utils/test_ssrf_adapter.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 29397,
+      &quot;bytes&quot;: 30443,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -5503,7 +5567,7 @@
     {
       &quot;path&quot;: &quot;tests/unit/utils/test_urls.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 20684,
+      &quot;bytes&quot;: 21027,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -5932,7 +5996,7 @@
   }
 }</pre></details>
 <h2>Fix first (4 critical/high)</h2>
-<table class="data"><thead><tr><th>Severity</th><th>Rule</th><th>Finding</th><th>Remediation</th></tr></thead><tbody><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-004</code> (ASI05)</td><td>eval() / Function Constructor Invocation<br><code class="muted">tests/unit/preprocessing/test_linear_time.py:682</code><br><span class="muted">Evidence: </span><code>make = eval(&quot;lambda k: &quot; + sys.argv[2])</code></td><td>Eliminate eval(). Use safe AST parsers or isolated sandboxes (e.g. E2B Firecracker microVMs).</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-002</code> (LLM02)</td><td>Hardcoded Credential or API Secret<br><code class="muted">tests/unit/servers/test_confluence_server.py:217</code><br><span class="muted">Evidence: </span><code>client_secret=&quot;server_client_secret&quot;,</code></td><td>Move credentials to secure environment variables or a key vault. Never commit API keys.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-002</code> (LLM02)</td><td>Hardcoded Credential or API Secret<br><code class="muted">tests/unit/servers/test_jira_server.py:440</code><br><span class="muted">Evidence: </span><code>client_secret=&quot;server_client_secret&quot;,</code></td><td>Move credentials to secure environment variables or a key vault. Never commit API keys.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-006</code> (LLM06)</td><td>Unfiltered SSRF / Arbitrary Network Egress<br><code class="muted">tests/unit/jira/test_attachments.py:1884</code><br><span class="muted">Evidence: </span><code>def fetch(url: str, *args: object, **kwargs: object) -&gt; bytes:</code></td><td>Define an explicit egress domain allowlist and block private IP ranges (127.0.0.1, 10.0.0.0/8, 169.254.169.254).</td></tr></tbody></table>
+<table class="data"><thead><tr><th>Severity</th><th>Rule</th><th>Finding</th><th>Remediation</th></tr></thead><tbody><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-004</code> (ASI05)</td><td>eval() / Function Constructor Invocation<br><code class="muted">tests/unit/preprocessing/test_linear_time.py:701</code><br><span class="muted">Evidence: </span><code>make = eval(&quot;lambda k: &quot; + sys.argv[2])</code></td><td>Eliminate eval(). Use safe AST parsers or isolated sandboxes (e.g. E2B Firecracker microVMs).</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-002</code> (LLM02)</td><td>Hardcoded Credential or API Secret<br><code class="muted">tests/unit/servers/test_confluence_server.py:217</code><br><span class="muted">Evidence: </span><code>client_secret=&quot;server_client_secret&quot;,</code></td><td>Move credentials to secure environment variables or a key vault. Never commit API keys.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-002</code> (LLM02)</td><td>Hardcoded Credential or API Secret<br><code class="muted">tests/unit/servers/test_jira_server.py:441</code><br><span class="muted">Evidence: </span><code>client_secret=&quot;server_client_secret&quot;,</code></td><td>Move credentials to secure environment variables or a key vault. Never commit API keys.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-006</code> (LLM06)</td><td>Unfiltered SSRF / Arbitrary Network Egress<br><code class="muted">tests/unit/jira/test_attachments.py:2212</code><br><span class="muted">Evidence: </span><code>def fetch(url: str, *args: object, **kwargs: object) -&gt; bytes:</code></td><td>Define an explicit egress domain allowlist and block private IP ranges (127.0.0.1, 10.0.0.0/8, 169.254.169.254).</td></tr></tbody></table>
 <h2>Permissions</h2>
 <p>Scope: <strong>broad</strong> · Shell: disabled · Network egress: yes · File deletion: enabled · Human approval: none</p>
 <h2>Provenance</h2>
