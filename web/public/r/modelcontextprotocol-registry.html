@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://opentrustbench.com/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"modelcontextprotocol__registry — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of modelcontextprotocol__registry: 1 findings (1 critical), permission scope moderate.","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/modelcontextprotocol-registry.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"modelcontextprotocol__registry — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of modelcontextprotocol__registry: 1 findings (1 critical), permission scope moderate.","datePublished":"2026-12-21","dateModified":"2026-12-21","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/modelcontextprotocol-registry.html"}]}</script>
 <link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body data-scan="2026-12-15">
+<body data-scan="2026-12-21">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="nav-inner">
 <a class="brand" href="../"><span class="brand-mark">O</span>OpenTrustBench</a>
@@ -33,12 +33,12 @@
 <p class="eyebrow">Trust Card · Static snapshot</p>
 <h1>modelcontextprotocol__registry <span class="grade ">U</span></h1>
 <p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 1 findings (1 critical) · scope moderate · Not ranked: insufficient static coverage.</p>
-<p class="muted">Scanned 2026-12-15 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream modelcontextprotocol/registry @ f8162eb (2026-12-14)</p>
+<p class="muted">Scanned 2026-12-21 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream modelcontextprotocol/registry @ 4fff315 (2026-12-19)</p>
 <h2>Score breakdown</h2>
 <p>No numeric score or breakdown: insufficient static coverage. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <p class="muted">Insufficient static coverage: Unsupported source present; Scan limits reached; Symlinks or special files were not examined. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <h2>Coverage: limited</h2>
-<p>Static-heuristic scope: 232 analyzed / 738 discovered files; 417 unsupported source files; 507 excluded; 0 read errors; 1 truncations. This is not a semantic coverage percentage or proof of safety.</p>
+<p>Static-heuristic scope: 236 analyzed / 790 discovered files; 465 unsupported source files; 555 excluded; 0 read errors; 1 truncations. This is not a semantic coverage percentage or proof of safety.</p>
 <ul><li>Unsupported source present</li><li>Scan limits reached</li><li>Symlinks or special files were not examined</li><li>Coverage describes the files read and regex rules applied, not semantic, runtime, or dependency coverage.</li><li>Supported code is JavaScript, TypeScript, and Python; JSON/YAML receive only the credential rule.</li><li>Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.</li><li>Ignored directories, declarations, and non-implementation assets are outside rule scope.</li></ul>
 <details><summary>File coverage, applied rules and scan limits</summary><pre>{
   &quot;mode&quot;: &quot;static-heuristic&quot;,
@@ -54,7 +54,7 @@
     &quot;Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.&quot;,
     &quot;Ignored directories, declarations, and non-implementation assets are outside rule scope.&quot;
   ],
-  &quot;discoveredFiles&quot;: 738,
+  &quot;discoveredFiles&quot;: 790,
   &quot;analyzedFiles&quot;: [
     {
       &quot;path&quot;: &quot;.github/dependabot.yml&quot;,
@@ -194,7 +194,7 @@
     {
       &quot;path&quot;: &quot;deploy/Pulumi.gcpProd.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 7756,
+      &quot;bytes&quot;: 7759,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -645,6 +645,15 @@
       &quot;path&quot;: &quot;deploy/pkg/k8s/dashboards/registry-publish-diagnostics.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
       &quot;bytes&quot;: 10292,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-002&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;deploy/pkg/k8s/dashboards/registry-sweep-coverage.json&quot;,
+      &quot;scope&quot;: &quot;data&quot;,
+      &quot;bytes&quot;: 34525,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -1432,7 +1441,7 @@
     {
       &quot;path&quot;: &quot;tools/admin/configure-malware-alerts.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 11707,
+      &quot;bytes&quot;: 13742,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1480,7 +1489,23 @@
     {
       &quot;path&quot;: &quot;tools/admin/moderation.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 15987,
+      &quot;bytes&quot;: 24378,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;tools/admin/test_malware_alerts.py&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 3476,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1496,7 +1521,39 @@
     {
       &quot;path&quot;: &quot;tools/admin/test_moderation.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3810,
+      &quot;bytes&quot;: 10278,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;tools/admin/test_verify_preview.py&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 8100,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;tools/admin/verify_preview.py&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 12680,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2595,6 +2652,7 @@
     &quot;deploy/pkg/k8s/monitoring.go&quot;,
     &quot;deploy/pkg/k8s/monitoring_normalization.go&quot;,
     &quot;deploy/pkg/k8s/monitoring_normalization_test.go&quot;,
+    &quot;deploy/pkg/k8s/monitoring_sweep_test.go&quot;,
     &quot;deploy/pkg/k8s/placement.go&quot;,
     &quot;deploy/pkg/k8s/placement_test.go&quot;,
     &quot;deploy/pkg/k8s/postgres.go&quot;,
@@ -2673,6 +2731,8 @@
     &quot;internal/api/handlers/v0/auth/oidc.go&quot;,
     &quot;internal/api/handlers/v0/auth/oidc_internal_test.go&quot;,
     &quot;internal/api/handlers/v0/auth/oidc_test.go&quot;,
+    &quot;internal/api/handlers/v0/automation.go&quot;,
+    &quot;internal/api/handlers/v0/bundle_preview.go&quot;,
     &quot;internal/api/handlers/v0/edit.go&quot;,
     &quot;internal/api/handlers/v0/edit_test.go&quot;,
     &quot;internal/api/handlers/v0/health.go&quot;,
@@ -2702,7 +2762,12 @@
     &quot;internal/api/handlers/v0/shared_remote_urls_test.go&quot;,
     &quot;internal/api/handlers/v0/status.go&quot;,
     &quot;internal/api/handlers/v0/status_test.go&quot;,
+    &quot;internal/api/handlers/v0/sweep_approval.go&quot;,
+    &quot;internal/api/handlers/v0/sweep_approval_internal_test.go&quot;,
+    &quot;internal/api/handlers/v0/sweep_groups_internal_test.go&quot;,
     &quot;internal/api/handlers/v0/sweep_preview.go&quot;,
+    &quot;internal/api/handlers/v0/sweep_verification.go&quot;,
+    &quot;internal/api/handlers/v0/sweep_verification_internal_test.go&quot;,
     &quot;internal/api/handlers/v0/telemetry_test.go&quot;,
     &quot;internal/api/handlers/v0/ui.go&quot;,
     &quot;internal/api/handlers/v0/ui_index.html&quot;,
@@ -2712,6 +2777,8 @@
     &quot;internal/api/handlers/v0/version.go&quot;,
     &quot;internal/api/handlers/v0/version_test.go&quot;,
     &quot;internal/api/openapi_compliance_test.go&quot;,
+    &quot;internal/api/router/approval_test.go&quot;,
+    &quot;internal/api/router/automation_test.go&quot;,
     &quot;internal/api/router/moderation_review_test.go&quot;,
     &quot;internal/api/router/namespace_blocks_test.go&quot;,
     &quot;internal/api/router/observability_test.go&quot;,
@@ -2729,6 +2796,13 @@
     &quot;internal/auth/types.go&quot;,
     &quot;internal/config/config.go&quot;,
     &quot;internal/config/pool_limits_test.go&quot;,
+    &quot;internal/database/automation.go&quot;,
+    &quot;internal/database/automation_approval.go&quot;,
+    &quot;internal/database/automation_approval_internal_test.go&quot;,
+    &quot;internal/database/automation_internal_test.go&quot;,
+    &quot;internal/database/automation_policy.go&quot;,
+    &quot;internal/database/automation_undo.go&quot;,
+    &quot;internal/database/coverage_internal_test.go&quot;,
     &quot;internal/database/database.go&quot;,
     &quot;internal/database/listing_backfill.go&quot;,
     &quot;internal/database/listing_json.go&quot;,
@@ -2759,6 +2833,9 @@
     &quot;internal/database/migrations/022_blocked_namespaces.sql&quot;,
     &quot;internal/database/migrations/023_moderation_review.sql&quot;,
     &quot;internal/database/migrations/024_sweep_preview.sql&quot;,
+    &quot;internal/database/migrations/025_moderation_automation.sql&quot;,
+    &quot;internal/database/migrations/026_sweep_image_digests.sql&quot;,
+    &quot;internal/database/migrations/027_sweep_artifact_cache.sql&quot;,
     &quot;internal/database/moderation.go&quot;,
     &quot;internal/database/namespace_blocks.go&quot;,
     &quot;internal/database/pool_limits.go&quot;,
@@ -2772,6 +2849,7 @@
     &quot;internal/database/search_suffix_test.go&quot;,
     &quot;internal/database/sweep_preview.go&quot;,
     &quot;internal/database/sweep_preview_internal_test.go&quot;,
+    &quot;internal/database/sweep_verification.go&quot;,
     &quot;internal/database/testutil.go&quot;,
     &quot;internal/database/testutil_internal_test.go&quot;,
     &quot;internal/database/updated_cursor_window_internal_test.go&quot;,
@@ -2784,15 +2862,36 @@
     &quot;internal/database/updated_page_test.go&quot;,
     &quot;internal/importer/importer.go&quot;,
     &quot;internal/importer/importer_test.go&quot;,
+    &quot;internal/malware/artifact_cache.go&quot;,
+    &quot;internal/malware/artifacts.go&quot;,
+    &quot;internal/malware/bundle_evidence.go&quot;,
+    &quot;internal/malware/bundle_evidence_internal_test.go&quot;,
+    &quot;internal/malware/coverage.go&quot;,
+    &quot;internal/malware/coverage_internal_test.go&quot;,
     &quot;internal/malware/existence.go&quot;,
+    &quot;internal/malware/hosted.go&quot;,
+    &quot;internal/malware/hosted_internal_test.go&quot;,
+    &quot;internal/malware/oci_preview.go&quot;,
     &quot;internal/malware/osv.go&quot;,
     &quot;internal/malware/osv_test.go&quot;,
     &quot;internal/malware/pypi.go&quot;,
+    &quot;internal/malware/recheck.go&quot;,
+    &quot;internal/malware/recheck_batch.go&quot;,
+    &quot;internal/malware/recheck_internal_test.go&quot;,
+    &quot;internal/malware/release_index.go&quot;,
     &quot;internal/malware/report.go&quot;,
     &quot;internal/malware/submission.go&quot;,
     &quot;internal/malware/sweep.go&quot;,
     &quot;internal/malware/sweep_test.go&quot;,
+    &quot;internal/malware/traffic.go&quot;,
+    &quot;internal/malware/traffic_internal_test.go&quot;,
     &quot;internal/malware/version.go&quot;,
+    &quot;internal/malware/website.go&quot;,
+    &quot;internal/malware/website_advisory.go&quot;,
+    &quot;internal/malware/website_advisory_internal_test.go&quot;,
+    &quot;internal/malware/website_install.go&quot;,
+    &quot;internal/malware/website_internal_test.go&quot;,
+    &quot;internal/service/automation_test.go&quot;,
     &quot;internal/service/registry_service.go&quot;,
     &quot;internal/service/registry_service_publish_transaction_test.go&quot;,
     &quot;internal/service/registry_service_test.go&quot;,
@@ -2844,7 +2943,11 @@
     &quot;internal/usage/testdata/networks/ip2asn-v4.tsv&quot;,
     &quot;internal/validators/constants.go&quot;,
     &quot;internal/validators/export_test.go&quot;,
+    &quot;internal/validators/hosted_probe.go&quot;,
+    &quot;internal/validators/hosted_probe_internal_test.go&quot;,
     &quot;internal/validators/malware_test.go&quot;,
+    &quot;internal/validators/mcp_probe.go&quot;,
+    &quot;internal/validators/mcp_probe_internal_test.go&quot;,
     &quot;internal/validators/package.go&quot;,
     &quot;internal/validators/package_test.go&quot;,
     &quot;internal/validators/preflight_internal_test.go&quot;,
@@ -2880,6 +2983,8 @@
     &quot;internal/validators/validation_types_test.go&quot;,
     &quot;internal/validators/validators.go&quot;,
     &quot;internal/validators/validators_test.go&quot;,
+    &quot;internal/validators/website_probe.go&quot;,
+    &quot;internal/validators/website_probe_internal_test.go&quot;,
     &quot;pkg/api/v0/publish.go&quot;,
     &quot;pkg/api/v0/types.go&quot;,
     &quot;pkg/model/argument.go&quot;,
@@ -3399,6 +3504,10 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;deploy/pkg/k8s/monitoring_sweep_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;deploy/pkg/k8s/placement.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -3823,6 +3932,14 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/automation.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/bundle_preview.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/api/handlers/v0/edit.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -3939,7 +4056,27 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/sweep_approval.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/sweep_approval_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/sweep_groups_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/api/handlers/v0/sweep_preview.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/sweep_verification.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/sweep_verification_internal_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -3976,6 +4113,14 @@
     },
     {
       &quot;path&quot;: &quot;internal/api/openapi_compliance_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/api/router/approval_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/api/router/automation_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4044,6 +4189,34 @@
     },
     {
       &quot;path&quot;: &quot;internal/config/pool_limits_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/automation.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/automation_approval.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/automation_approval_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/automation_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/automation_policy.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/automation_undo.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/coverage_internal_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4167,6 +4340,18 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/database/migrations/025_moderation_automation.sql&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/migrations/026_sweep_image_digests.sql&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/migrations/027_sweep_artifact_cache.sql&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/database/moderation.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -4219,6 +4404,10 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/database/sweep_verification.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/database/testutil.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -4267,7 +4456,43 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/malware/artifact_cache.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/artifacts.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/bundle_evidence.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/bundle_evidence_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/coverage.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/coverage_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/malware/existence.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/hosted.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/hosted_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/oci_preview.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4280,6 +4505,22 @@
     },
     {
       &quot;path&quot;: &quot;internal/malware/pypi.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/recheck.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/recheck_batch.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/recheck_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/release_index.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4299,7 +4540,39 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/malware/traffic.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/traffic_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/malware/version.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/website.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/website_advisory.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/website_advisory_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/website_install.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/website_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/service/automation_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4567,7 +4840,23 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/validators/hosted_probe.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/validators/hosted_probe_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/validators/malware_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/validators/mcp_probe.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/validators/mcp_probe_internal_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4712,6 +5001,14 @@
     },
     {
       &quot;path&quot;: &quot;internal/validators/validators_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/validators/website_probe.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/validators/website_probe_internal_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {

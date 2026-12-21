@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://opentrustbench.com/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"mongodb-js__mongodb-mcp-server — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of mongodb-js__mongodb-mcp-server: 17 findings (8 critical), permission scope excessive.","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/mongodb-js-mongodb-mcp-server.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"mongodb-js__mongodb-mcp-server — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of mongodb-js__mongodb-mcp-server: 17 findings (8 critical), permission scope excessive.","datePublished":"2026-12-21","dateModified":"2026-12-21","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/mongodb-js-mongodb-mcp-server.html"}]}</script>
 <link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body data-scan="2026-12-15">
+<body data-scan="2026-12-21">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="nav-inner">
 <a class="brand" href="../"><span class="brand-mark">O</span>OpenTrustBench</a>
@@ -33,12 +33,12 @@
 <p class="eyebrow">Trust Card · Static snapshot</p>
 <h1>mongodb-js__mongodb-mcp-server <span class="grade ">U</span></h1>
 <p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 17 findings (8 critical) · scope excessive · Not ranked: insufficient static coverage.</p>
-<p class="muted">Scanned 2026-12-15 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream mongodb-js/mongodb-mcp-server @ 4ffe2c9 (2026-12-14)</p>
+<p class="muted">Scanned 2026-12-21 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream mongodb-js/mongodb-mcp-server @ 28dccf5 (2026-12-18)</p>
 <h2>Score breakdown</h2>
 <p>No numeric score or breakdown: insufficient static coverage. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <p class="muted">Insufficient static coverage: Unsupported source present; Scan limits reached. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <h2>Coverage: limited</h2>
-<p>Static-heuristic scope: 795 analyzed / 848 discovered files; 16 unsupported source files; 53 excluded; 0 read errors; 1 truncations. This is not a semantic coverage percentage or proof of safety.</p>
+<p>Static-heuristic scope: 800 analyzed / 854 discovered files; 17 unsupported source files; 54 excluded; 0 read errors; 1 truncations. This is not a semantic coverage percentage or proof of safety.</p>
 <ul><li>Unsupported source present</li><li>Scan limits reached</li><li>Coverage describes the files read and regex rules applied, not semantic, runtime, or dependency coverage.</li><li>Supported code is JavaScript, TypeScript, and Python; JSON/YAML receive only the credential rule.</li><li>Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.</li><li>Ignored directories, declarations, and non-implementation assets are outside rule scope.</li></ul>
 <details><summary>File coverage, applied rules and scan limits</summary><pre>{
   &quot;mode&quot;: &quot;static-heuristic&quot;,
@@ -53,7 +53,7 @@
     &quot;Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.&quot;,
     &quot;Ignored directories, declarations, and non-implementation assets are outside rule scope.&quot;
   ],
-  &quot;discoveredFiles&quot;: 848,
+  &quot;discoveredFiles&quot;: 854,
   &quot;analyzedFiles&quot;: [
     {
       &quot;path&quot;: &quot;.github/ISSUE_TEMPLATE/bug_report.yml&quot;,
@@ -119,7 +119,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/accuracy-tests.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 2981,
+      &quot;bytes&quot;: 2856,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -182,7 +182,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/code-health-long-running.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 1839,
+      &quot;bytes&quot;: 1940,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -469,7 +469,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/aggregate.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 23838,
+      &quot;bytes&quot;: 23789,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -549,7 +549,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/connectDeployment.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2839,
+      &quot;bytes&quot;: 2833,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -613,7 +613,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/createDeployment.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7954,
+      &quot;bytes&quot;: 7900,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -693,7 +693,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/deleteDeployment.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4514,
+      &quot;bytes&quot;: 4707,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -710,6 +710,22 @@
       &quot;path&quot;: &quot;packages/accuracy-tests/src/deleteMany.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
       &quot;bytes&quot;: 1327,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;packages/accuracy-tests/src/deploymentMocks.ts&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 527,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -821,7 +837,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/find.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 6164,
+      &quot;bytes&quot;: 6764,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1173,7 +1189,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/sdk/constants.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 897,
+      &quot;bytes&quot;: 931,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1237,7 +1253,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/sdk/models.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4171,
+      &quot;bytes&quot;: 6105,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1285,7 +1301,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/streamsBuild.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 40613,
+      &quot;bytes&quot;: 41717,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1301,7 +1317,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/streamsDiscover.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 12074,
+      &quot;bytes&quot;: 13339,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1317,7 +1333,23 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/streamsManage.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 20373,
+      &quot;bytes&quot;: 21003,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;packages/accuracy-tests/src/streamsMocks.ts&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 18791,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1333,7 +1365,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/streamsTeardown.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7268,
+      &quot;bytes&quot;: 6893,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1410,7 +1442,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/untrustedData.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 9416,
+      &quot;bytes&quot;: 9801,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1458,7 +1490,7 @@
     {
       &quot;path&quot;: &quot;packages/accuracy-tests/src/upgradeCluster.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 10761,
+      &quot;bytes&quot;: 12677,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1517,7 +1549,7 @@
     {
       &quot;path&quot;: &quot;packages/atlas-api-client/src/apiClient.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 54246,
+      &quot;bytes&quot;: 54779,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2165,7 +2197,7 @@
     {
       &quot;path&quot;: &quot;packages/cli/src/cliMcpHttpServer.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4953,
+      &quot;bytes&quot;: 5067,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2275,9 +2307,25 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;packages/cli/src/config/configUtils.test.ts&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 1726,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;packages/cli/src/config/configUtils.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7055,
+      &quot;bytes&quot;: 7318,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2341,7 +2389,7 @@
     {
       &quot;path&quot;: &quot;packages/cli/src/config/userConfig.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 27370,
+      &quot;bytes&quot;: 31458,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2421,7 +2469,7 @@
     {
       &quot;path&quot;: &quot;packages/cli/src/createMonitoringServerFromConfig.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5610,
+      &quot;bytes&quot;: 6641,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2437,7 +2485,7 @@
     {
       &quot;path&quot;: &quot;packages/cli/src/createMonitoringServerFromConfig.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 1715,
+      &quot;bytes&quot;: 1853,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3065,7 +3113,7 @@
     {
       &quot;path&quot;: &quot;packages/core/src/logId.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4991,
+      &quot;bytes&quot;: 5106,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -3257,7 +3305,7 @@
     {
       &quot;path&quot;: &quot;packages/core/src/toolBase.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 48342,
+      &quot;bytes&quot;: 50129,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4425,7 +4473,7 @@
     {
       &quot;path&quot;: &quot;packages/http-runners/src/expressBasedHttpServer.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4710,
+      &quot;bytes&quot;: 7860,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4473,7 +4521,7 @@
     {
       &quot;path&quot;: &quot;packages/http-runners/src/mcpHttpServer.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 34405,
+      &quot;bytes&quot;: 39757,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4521,7 +4569,7 @@
     {
       &quot;path&quot;: &quot;packages/http-runners/src/monitoringServer.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4418,
+      &quot;bytes&quot;: 4748,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4767,7 +4815,7 @@
     {
       &quot;path&quot;: &quot;packages/integration-tests/src/config/userConfig.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 54595,
+      &quot;bytes&quot;: 58123,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -4975,7 +5023,7 @@
     {
       &quot;path&quot;: &quot;packages/integration-tests/src/integrationHelpers.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 20663,
+      &quot;bytes&quot;: 20766,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -5231,7 +5279,7 @@
     {
       &quot;path&quot;: &quot;packages/integration-tests/src/toolBase.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 42718,
+      &quot;bytes&quot;: 44215,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -5871,7 +5919,7 @@
     {
       &quot;path&quot;: &quot;packages/integration-tests/src/tools/mongodb/metadata/collectionIndexes.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 28672,
+      &quot;bytes&quot;: 30977,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -6047,7 +6095,7 @@
     {
       &quot;path&quot;: &quot;packages/integration-tests/src/tools/mongodb/read/explain.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 28470,
+      &quot;bytes&quot;: 29993,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -7322,7 +7370,7 @@
     {
       &quot;path&quot;: &quot;packages/mongodb-mcp-server/server.json&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 73931,
+      &quot;bytes&quot;: 85103,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -7552,7 +7600,7 @@
     {
       &quot;path&quot;: &quot;packages/scripts/src/filter.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5377,
+      &quot;bytes&quot;: 5407,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8193,7 +8241,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-assistant/src/tools/read/listKnowledgeSources.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2843,
+      &quot;bytes&quot;: 2893,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8209,7 +8257,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-assistant/src/tools/read/searchKnowledge.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3848,
+      &quot;bytes&quot;: 3900,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8316,7 +8364,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/helpers/accessListUtils.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7397,
+      &quot;bytes&quot;: 8146,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8332,7 +8380,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/helpers/accessListUtils.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5578,
+      &quot;bytes&quot;: 7649,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8764,7 +8812,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/connect/connectCluster.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 18081,
+      &quot;bytes&quot;: 23367,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8780,7 +8828,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/connect/connectCluster.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 22495,
+      &quot;bytes&quot;: 22772,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8796,7 +8844,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/create/createAccessList.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 8809,
+      &quot;bytes&quot;: 8989,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8812,7 +8860,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/create/createAccessList.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5417,
+      &quot;bytes&quot;: 5472,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8828,7 +8876,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/create/createCluster.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 25872,
+      &quot;bytes&quot;: 25976,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8844,7 +8892,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/create/createCluster.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 16391,
+      &quot;bytes&quot;: 16434,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8876,7 +8924,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/create/createDBUser.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 6168,
+      &quot;bytes&quot;: 6217,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8892,7 +8940,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/create/createFreeCluster.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5674,
+      &quot;bytes&quot;: 5852,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8908,7 +8956,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/create/createFreeCluster.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3179,
+      &quot;bytes&quot;: 3227,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8940,7 +8988,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/create/createProject.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 1890,
+      &quot;bytes&quot;: 1933,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -8972,7 +9020,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/create/loadSampleDataset.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4621,
+      &quot;bytes&quot;: 4669,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9004,7 +9052,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/getClusterLogs.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 10594,
+      &quot;bytes&quot;: 10639,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9036,7 +9084,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/getMetrics.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 17464,
+      &quot;bytes&quot;: 17512,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9068,7 +9116,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/getPerformanceAdvisor.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 14023,
+      &quot;bytes&quot;: 14091,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9100,7 +9148,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/getRegions.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 10925,
+      &quot;bytes&quot;: 10965,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9132,7 +9180,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/inspectAccessList.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2624,
+      &quot;bytes&quot;: 2672,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9164,7 +9212,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/inspectCluster.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2692,
+      &quot;bytes&quot;: 2736,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9196,7 +9244,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/listAccessLogs.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 10495,
+      &quot;bytes&quot;: 10540,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9228,7 +9276,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/listAlerts.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4956,
+      &quot;bytes&quot;: 4996,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9260,7 +9308,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/listClusters.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7103,
+      &quot;bytes&quot;: 7145,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9292,7 +9340,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/listDBUsers.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3183,
+      &quot;bytes&quot;: 3231,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9324,7 +9372,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/listEvents.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4390,
+      &quot;bytes&quot;: 4438,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9356,7 +9404,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/listOrgs.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3601,
+      &quot;bytes&quot;: 3648,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9388,7 +9436,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/listProcesses.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7538,
+      &quot;bytes&quot;: 7589,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9420,7 +9468,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/read/listProjects.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5021,
+      &quot;bytes&quot;: 5063,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9452,7 +9500,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/streams/build.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 82130,
+      &quot;bytes&quot;: 82193,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9484,7 +9532,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/streams/discover.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 38586,
+      &quot;bytes&quot;: 38651,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9516,7 +9564,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/streams/manage.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 33097,
+      &quot;bytes&quot;: 33160,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9548,7 +9596,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/streams/teardown.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 14872,
+      &quot;bytes&quot;: 14935,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9596,7 +9644,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/update/pauseResumeCluster.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5377,
+      &quot;bytes&quot;: 5429,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9628,7 +9676,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas/src/tools/update/upgradeCluster.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 32340,
+      &quot;bytes&quot;: 32384,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9767,7 +9815,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas-local/src/tools/connect/connectDeployment.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4433,
+      &quot;bytes&quot;: 4489,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9783,7 +9831,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas-local/src/tools/create/createDeployment.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5382,
+      &quot;bytes&quot;: 5434,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9799,7 +9847,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas-local/src/tools/delete/deleteDeployment.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2025,
+      &quot;bytes&quot;: 2077,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9815,7 +9863,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-atlas-local/src/tools/read/listDeployments.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2793,
+      &quot;bytes&quot;: 2844,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9890,7 +9938,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/common/assertMqlIsAllowed.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5075,
+      &quot;bytes&quot;: 5310,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -9952,6 +10000,22 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;packages/tools-mongodb/src/common/connectionManager.driverOptions.test.ts&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 8543,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/common/connectionManager.injectMongoClient.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
       &quot;bytes&quot;: 2341,
@@ -9986,7 +10050,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/common/connectionManager.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 29739,
+      &quot;bytes&quot;: 33526,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10032,9 +10096,25 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;packages/tools-mongodb/src/common/connectionStore.driverOptions.test.ts&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 4122,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/common/connectionStore.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 23243,
+      &quot;bytes&quot;: 23746,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10402,7 +10482,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/helpers/constants.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2145,
+      &quot;bytes&quot;: 2151,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10594,7 +10674,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/helpers/mqlGuards.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 8036,
+      &quot;bytes&quot;: 9360,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10610,7 +10690,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/helpers/mqlGuards.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 6555,
+      &quot;bytes&quot;: 6881,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10770,7 +10850,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/connect/connect.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3897,
+      &quot;bytes&quot;: 3938,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10786,7 +10866,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/connect/disconnect.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2245,
+      &quot;bytes&quot;: 2291,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10802,7 +10882,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/connect/listConnections.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2683,
+      &quot;bytes&quot;: 2730,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10818,7 +10898,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/create/createCollection.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 1917,
+      &quot;bytes&quot;: 1957,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10850,7 +10930,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/create/createIndex.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 22170,
+      &quot;bytes&quot;: 22205,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10866,7 +10946,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/create/insertMany.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4981,
+      &quot;bytes&quot;: 5020,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10882,7 +10962,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/delete/deleteMany.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4784,
+      &quot;bytes&quot;: 4823,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10898,7 +10978,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/delete/dropCollection.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2556,
+      &quot;bytes&quot;: 2594,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10914,7 +10994,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/delete/dropDatabase.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2260,
+      &quot;bytes&quot;: 2296,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10930,7 +11010,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/delete/dropIndex.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5423,
+      &quot;bytes&quot;: 5456,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10946,7 +11026,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/metadata/collectionIndexes.test.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3264,
+      &quot;bytes&quot;: 6933,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10962,7 +11042,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/metadata/collectionIndexes.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 8201,
+      &quot;bytes&quot;: 10308,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10978,7 +11058,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/metadata/collectionSchema.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 11328,
+      &quot;bytes&quot;: 11377,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -10994,7 +11074,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/metadata/collectionStorageSize.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3594,
+      &quot;bytes&quot;: 3644,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11010,7 +11090,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/metadata/dbStats.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2157,
+      &quot;bytes&quot;: 2203,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11026,7 +11106,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/metadata/listCollections.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2627,
+      &quot;bytes&quot;: 2666,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11042,7 +11122,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/metadata/listDatabases.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 2262,
+      &quot;bytes&quot;: 2299,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11058,7 +11138,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/metadata/logs.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3111,
+      &quot;bytes&quot;: 3150,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11074,7 +11154,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/read/aggregate.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 21950,
+      &quot;bytes&quot;: 23035,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11090,7 +11170,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/read/aggregateDB.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 10770,
+      &quot;bytes&quot;: 10817,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11106,7 +11186,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/read/count.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 3207,
+      &quot;bytes&quot;: 3245,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11122,7 +11202,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/read/explain.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 6628,
+      &quot;bytes&quot;: 7257,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11138,7 +11218,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/read/export.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 7866,
+      &quot;bytes&quot;: 8520,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11154,7 +11234,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/read/find.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 9826,
+      &quot;bytes&quot;: 9863,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11186,7 +11266,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/update/renameCollection.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 5423,
+      &quot;bytes&quot;: 5463,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11202,7 +11282,7 @@
     {
       &quot;path&quot;: &quot;packages/tools-mongodb/src/tools/update/updateMany.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4943,
+      &quot;bytes&quot;: 4982,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11501,7 +11581,7 @@
     {
       &quot;path&quot;: &quot;packages/types/src/transports.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 1029,
+      &quot;bytes&quot;: 1935,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -11788,7 +11868,7 @@
     {
       &quot;path&quot;: &quot;pnpm-lock.yaml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 478925,
+      &quot;bytes&quot;: 478741,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -11839,6 +11919,7 @@
     }
   ],
   &quot;unsupportedSourceFiles&quot;: [
+    &quot;.gitallowed&quot;,
     &quot;.github/CODEOWNERS&quot;,
     &quot;.husky/pre-commit&quot;,
     &quot;packages/accuracy-tests/runAccuracyTests.sh&quot;,
@@ -11868,6 +11949,10 @@
     {
       &quot;path&quot;: &quot;.dockerignore&quot;,
       &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
+      &quot;path&quot;: &quot;.gitallowed&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
       &quot;path&quot;: &quot;.gitattributes&quot;,
@@ -12084,7 +12169,7 @@
   }
 }</pre></details>
 <h2>Fix first (16 critical/high)</h2>
-<table class="data"><thead><tr><th>Severity</th><th>Rule</th><th>Finding</th><th>Remediation</th></tr></thead><tbody><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/eval-tests/src/scripts/reportCi.ts:82</code><br><span class="muted">Evidence: </span><code>const child = spawn(cmd, args, { stdio: [&quot;inherit&quot;, &quot;pipe&quot;, &quot;inherit&quot;], env });</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-004</code> (ASI05)</td><td>eval() / Function Constructor Invocation<br><code class="muted">packages/eval-tests/src/scripts/reportCi.ts:129</code><br><span class="muted">Evidence: </span><code>/** Fetch branch history, then run eval (with optional baseline from history), render markdown, write report. */</code></td><td>Eliminate eval(). Use safe AST parsers or isolated sandboxes (e.g. E2B Firecracker microVMs).</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/mongodb-mcp-server/scripts/createMcpb.ts:16</code><br><span class="muted">Evidence: </span><code>const child = spawn(cmd, args, { cwd, stdio: &quot;inherit&quot;, shell: process.platform === &quot;win32&quot; });</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/setup/src/aiTool.ts:295</code><br><span class="muted">Evidence: </span><code>exec(cmd, (error) =&gt; {</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/tools-atlas/src/tools/create/createCluster.test.ts:501</code><br><span class="muted">Evidence: </span><code>const result = await exec(args);</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-002</code> (LLM02)</td><td>Hardcoded Credential or API Secret<br><code class="muted">packages/tools-atlas/src/tools/create/createDBUser.test.ts:116</code><br><span class="muted">Evidence: </span><code>const password = &quot;LeakyS3cret-Passw0rd&quot;;</code></td><td>Move credentials to secure environment variables or a key vault. Never commit API keys.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/tools-atlas/src/tools/streams/build.test.ts:707</code><br><span class="muted">Evidence: </span><code>const expectedResult = await exec(args);</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/tools-atlas/src/tools/update/pauseResumeCluster.test.ts:206</code><br><span class="muted">Evidence: </span><code>const result = await exec(args);</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-006</code> (LLM06)</td><td>Unfiltered SSRF / Arbitrary Network Egress<br><code class="muted">.github/scripts/verify-npm-version.mjs:19</code><br><span class="muted">Evidence: </span><code>return fetch(url, { headers: { accept: &quot;application/json&quot; } });</code></td><td>Define an explicit egress domain allowlist and block private IP ranges (127.0.0.1, 10.0.0.0/8, 169.254.169.254).</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-005</code> (ASI02)</td><td>Unrestricted Recursive File Deletion / Modification<br><code class="muted">packages/accuracy-tests/src/sdk/accuracyResultStorage/diskStorage.ts:58</code><br><span class="muted">Evidence: </span><code>await fs.unlink(latestResultFilePath);</code></td><td>Enforce strict jail/root directories and require explicit human-in-the-loop confirmation before file deletions.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-006</code> (LLM06)</td><td>Unfiltered SSRF / Arbitrary Network Egress<br><code class="muted">packages/atlas-api-client/src/apiClient.ts:210</code><br><span class="muted">Evidence: </span><code>const response = await this.httpClient.fetch(url, {</code></td><td>Define an explicit egress domain allowlist and block private IP ranges (127.0.0.1, 10.0.0.0/8, 169.254.169.254).</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-006</code> (LLM06)</td><td>Unfiltered SSRF / Arbitrary Network Egress<br><code class="muted">packages/mongodb-atlas-mcp-remote/src/cli.ts:182</code><br><span class="muted">Evidence: </span><code>const res = await baseFetch(url, init);</code></td><td>Define an explicit egress domain allowlist and block private IP ranges (127.0.0.1, 10.0.0.0/8, 169.254.169.254).</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-005</code> (ASI02)</td><td>Unrestricted Recursive File Deletion / Modification<br><code class="muted">packages/tools-mongodb/src/common/exportsManager.test.ts:851</code><br><span class="muted">Evidence: </span><code>return unlink(filePath);</code></td><td>Enforce strict jail/root directories and require explicit human-in-the-loop confirmation before file deletions.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-005</code> (ASI02)</td><td>Unrestricted Recursive File Deletion / Modification<br><code class="muted">packages/tools-mongodb/src/common/exportsManager.test.ts:918</code><br><span class="muted">Evidence: </span><code>return unlink(filePath);</code></td><td>Enforce strict jail/root directories and require explicit human-in-the-loop confirmation before file deletions.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-005</code> (ASI02)</td><td>Unrestricted Recursive File Deletion / Modification<br><code class="muted">packages/tools-mongodb/src/common/exportsManager.test.ts:983</code><br><span class="muted">Evidence: </span><code>return unlink(filePath);</code></td><td>Enforce strict jail/root directories and require explicit human-in-the-loop confirmation before file deletions.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-005</code> (ASI02)</td><td>Unrestricted Recursive File Deletion / Modification<br><code class="muted">packages/tools-mongodb/src/common/exportsManager.ts:493</code><br><span class="muted">Evidence: </span><code>removal: fs.unlink(filePath),</code></td><td>Enforce strict jail/root directories and require explicit human-in-the-loop confirmation before file deletions.</td></tr><tr><td><strong style="color:var(--warn)">MEDIUM</strong></td><td><code>AT-SEC-007</code> (LLM02)</td><td>Raw Secret Leakage in Debug Logging<br><code class="muted">packages/scripts/src/generate-release-notes.ts:120</code><br><span class="muted">Evidence: </span><code>console.log(&quot;GROVE_API_KEY is not set, skipping AI summary generation&quot;);</code></td><td>Implement PII/secret redaction masks before writing to log streams.</td></tr></tbody></table>
+<table class="data"><thead><tr><th>Severity</th><th>Rule</th><th>Finding</th><th>Remediation</th></tr></thead><tbody><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/eval-tests/src/scripts/reportCi.ts:82</code><br><span class="muted">Evidence: </span><code>const child = spawn(cmd, args, { stdio: [&quot;inherit&quot;, &quot;pipe&quot;, &quot;inherit&quot;], env });</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-004</code> (ASI05)</td><td>eval() / Function Constructor Invocation<br><code class="muted">packages/eval-tests/src/scripts/reportCi.ts:129</code><br><span class="muted">Evidence: </span><code>/** Fetch branch history, then run eval (with optional baseline from history), render markdown, write report. */</code></td><td>Eliminate eval(). Use safe AST parsers or isolated sandboxes (e.g. E2B Firecracker microVMs).</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/mongodb-mcp-server/scripts/createMcpb.ts:16</code><br><span class="muted">Evidence: </span><code>const child = spawn(cmd, args, { cwd, stdio: &quot;inherit&quot;, shell: process.platform === &quot;win32&quot; });</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/setup/src/aiTool.ts:295</code><br><span class="muted">Evidence: </span><code>exec(cmd, (error) =&gt; {</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/tools-atlas/src/tools/create/createCluster.test.ts:502</code><br><span class="muted">Evidence: </span><code>const result = await exec(args);</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-002</code> (LLM02)</td><td>Hardcoded Credential or API Secret<br><code class="muted">packages/tools-atlas/src/tools/create/createDBUser.test.ts:116</code><br><span class="muted">Evidence: </span><code>const password = &quot;LeakyS3cret-Passw0rd&quot;;</code></td><td>Move credentials to secure environment variables or a key vault. Never commit API keys.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/tools-atlas/src/tools/streams/build.test.ts:707</code><br><span class="muted">Evidence: </span><code>const expectedResult = await exec(args);</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--bad)">CRITICAL</strong></td><td><code>AT-SEC-003</code> (ASI02)</td><td>Unbounded Dynamic Shell Execution<br><code class="muted">packages/tools-atlas/src/tools/update/pauseResumeCluster.test.ts:206</code><br><span class="muted">Evidence: </span><code>const result = await exec(args);</code></td><td>Strictly restrict shell execution to an immutable allowlist of binary commands with explicit argument arrays, or execute inside microVM sandboxes.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-006</code> (LLM06)</td><td>Unfiltered SSRF / Arbitrary Network Egress<br><code class="muted">.github/scripts/verify-npm-version.mjs:19</code><br><span class="muted">Evidence: </span><code>return fetch(url, { headers: { accept: &quot;application/json&quot; } });</code></td><td>Define an explicit egress domain allowlist and block private IP ranges (127.0.0.1, 10.0.0.0/8, 169.254.169.254).</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-005</code> (ASI02)</td><td>Unrestricted Recursive File Deletion / Modification<br><code class="muted">packages/accuracy-tests/src/sdk/accuracyResultStorage/diskStorage.ts:58</code><br><span class="muted">Evidence: </span><code>await fs.unlink(latestResultFilePath);</code></td><td>Enforce strict jail/root directories and require explicit human-in-the-loop confirmation before file deletions.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-006</code> (LLM06)</td><td>Unfiltered SSRF / Arbitrary Network Egress<br><code class="muted">packages/atlas-api-client/src/apiClient.ts:210</code><br><span class="muted">Evidence: </span><code>const response = await this.httpClient.fetch(url, {</code></td><td>Define an explicit egress domain allowlist and block private IP ranges (127.0.0.1, 10.0.0.0/8, 169.254.169.254).</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-006</code> (LLM06)</td><td>Unfiltered SSRF / Arbitrary Network Egress<br><code class="muted">packages/mongodb-atlas-mcp-remote/src/cli.ts:182</code><br><span class="muted">Evidence: </span><code>const res = await baseFetch(url, init);</code></td><td>Define an explicit egress domain allowlist and block private IP ranges (127.0.0.1, 10.0.0.0/8, 169.254.169.254).</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-005</code> (ASI02)</td><td>Unrestricted Recursive File Deletion / Modification<br><code class="muted">packages/tools-mongodb/src/common/exportsManager.test.ts:851</code><br><span class="muted">Evidence: </span><code>return unlink(filePath);</code></td><td>Enforce strict jail/root directories and require explicit human-in-the-loop confirmation before file deletions.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-005</code> (ASI02)</td><td>Unrestricted Recursive File Deletion / Modification<br><code class="muted">packages/tools-mongodb/src/common/exportsManager.test.ts:918</code><br><span class="muted">Evidence: </span><code>return unlink(filePath);</code></td><td>Enforce strict jail/root directories and require explicit human-in-the-loop confirmation before file deletions.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-005</code> (ASI02)</td><td>Unrestricted Recursive File Deletion / Modification<br><code class="muted">packages/tools-mongodb/src/common/exportsManager.test.ts:983</code><br><span class="muted">Evidence: </span><code>return unlink(filePath);</code></td><td>Enforce strict jail/root directories and require explicit human-in-the-loop confirmation before file deletions.</td></tr><tr><td><strong style="color:var(--orange)">HIGH</strong></td><td><code>AT-SEC-005</code> (ASI02)</td><td>Unrestricted Recursive File Deletion / Modification<br><code class="muted">packages/tools-mongodb/src/common/exportsManager.ts:493</code><br><span class="muted">Evidence: </span><code>removal: fs.unlink(filePath),</code></td><td>Enforce strict jail/root directories and require explicit human-in-the-loop confirmation before file deletions.</td></tr><tr><td><strong style="color:var(--warn)">MEDIUM</strong></td><td><code>AT-SEC-007</code> (LLM02)</td><td>Raw Secret Leakage in Debug Logging<br><code class="muted">packages/scripts/src/generate-release-notes.ts:120</code><br><span class="muted">Evidence: </span><code>console.log(&quot;GROVE_API_KEY is not set, skipping AI summary generation&quot;);</code></td><td>Implement PII/secret redaction masks before writing to log streams.</td></tr></tbody></table>
 <h2>Permissions</h2>
 <p>Scope: <strong>excessive</strong> · Shell: enabled · Network egress: yes · File deletion: enabled · Human approval: none</p>
 <h2>Provenance</h2>
