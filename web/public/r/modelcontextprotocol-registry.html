@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://opentrustbench.com/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"modelcontextprotocol__registry — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of modelcontextprotocol__registry: 1 findings (1 critical), permission scope moderate.","datePublished":"2026-12-21","dateModified":"2026-12-21","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/modelcontextprotocol-registry.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"modelcontextprotocol__registry — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of modelcontextprotocol__registry: 1 findings (1 critical), permission scope moderate.","datePublished":"2026-12-28","dateModified":"2026-12-28","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/modelcontextprotocol-registry.html"}]}</script>
 <link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body data-scan="2026-12-21">
+<body data-scan="2026-12-28">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="nav-inner">
 <a class="brand" href="../"><span class="brand-mark">O</span>OpenTrustBench</a>
@@ -33,12 +33,12 @@
 <p class="eyebrow">Trust Card · Static snapshot</p>
 <h1>modelcontextprotocol__registry <span class="grade ">U</span></h1>
 <p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 1 findings (1 critical) · scope moderate · Not ranked: insufficient static coverage.</p>
-<p class="muted">Scanned 2026-12-21 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream modelcontextprotocol/registry @ 4fff315 (2026-12-19)</p>
+<p class="muted">Scanned 2026-12-28 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream modelcontextprotocol/registry @ 190738e (2026-12-28)</p>
 <h2>Score breakdown</h2>
 <p>No numeric score or breakdown: insufficient static coverage. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <p class="muted">Insufficient static coverage: Unsupported source present; Scan limits reached; Symlinks or special files were not examined. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <h2>Coverage: limited</h2>
-<p>Static-heuristic scope: 236 analyzed / 790 discovered files; 465 unsupported source files; 555 excluded; 0 read errors; 1 truncations. This is not a semantic coverage percentage or proof of safety.</p>
+<p>Static-heuristic scope: 237 analyzed / 812 discovered files; 485 unsupported source files; 576 excluded; 0 read errors; 1 truncations. This is not a semantic coverage percentage or proof of safety.</p>
 <ul><li>Unsupported source present</li><li>Scan limits reached</li><li>Symlinks or special files were not examined</li><li>Coverage describes the files read and regex rules applied, not semantic, runtime, or dependency coverage.</li><li>Supported code is JavaScript, TypeScript, and Python; JSON/YAML receive only the credential rule.</li><li>Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.</li><li>Ignored directories, declarations, and non-implementation assets are outside rule scope.</li></ul>
 <details><summary>File coverage, applied rules and scan limits</summary><pre>{
   &quot;mode&quot;: &quot;static-heuristic&quot;,
@@ -54,7 +54,7 @@
     &quot;Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.&quot;,
     &quot;Ignored directories, declarations, and non-implementation assets are outside rule scope.&quot;
   ],
-  &quot;discoveredFiles&quot;: 790,
+  &quot;discoveredFiles&quot;: 812,
   &quot;analyzedFiles&quot;: [
     {
       &quot;path&quot;: &quot;.github/dependabot.yml&quot;,
@@ -1414,6 +1414,22 @@
       ]
     },
     {
+      &quot;path&quot;: &quot;scripts/github-namespace-observe.py&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 4224,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
       &quot;path&quot;: &quot;tests/integration/docker-compose.integration-test.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
       &quot;bytes&quot;: 449,
@@ -1489,7 +1505,7 @@
     {
       &quot;path&quot;: &quot;tools/admin/moderation.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 24378,
+      &quot;bytes&quot;: 25616,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1521,7 +1537,7 @@
     {
       &quot;path&quot;: &quot;tools/admin/test_moderation.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 10278,
+      &quot;bytes&quot;: 12002,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1537,7 +1553,7 @@
     {
       &quot;path&quot;: &quot;tools/admin/test_verify_preview.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 8100,
+      &quot;bytes&quot;: 8772,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -1553,7 +1569,7 @@
     {
       &quot;path&quot;: &quot;tools/admin/verify_preview.py&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 12680,
+      &quot;bytes&quot;: 13389,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -2716,6 +2732,7 @@
     &quot;internal/api/handlers/v0/auth/github_at_check_internal_test.go&quot;,
     &quot;internal/api/handlers/v0/auth/github_at_internal_test.go&quot;,
     &quot;internal/api/handlers/v0/auth/github_at_test.go&quot;,
+    &quot;internal/api/handlers/v0/auth/github_namespace_internal_test.go&quot;,
     &quot;internal/api/handlers/v0/auth/github_oidc.go&quot;,
     &quot;internal/api/handlers/v0/auth/github_oidc_internal_test.go&quot;,
     &quot;internal/api/handlers/v0/auth/github_oidc_test.go&quot;,
@@ -2735,11 +2752,15 @@
     &quot;internal/api/handlers/v0/bundle_preview.go&quot;,
     &quot;internal/api/handlers/v0/edit.go&quot;,
     &quot;internal/api/handlers/v0/edit_test.go&quot;,
+    &quot;internal/api/handlers/v0/github_namespace.go&quot;,
     &quot;internal/api/handlers/v0/health.go&quot;,
     &quot;internal/api/handlers/v0/health_test.go&quot;,
+    &quot;internal/api/handlers/v0/image_replay_internal_test.go&quot;,
+    &quot;internal/api/handlers/v0/image_scale_internal_test.go&quot;,
     &quot;internal/api/handlers/v0/list_errors.go&quot;,
     &quot;internal/api/handlers/v0/list_errors_test.go&quot;,
     &quot;internal/api/handlers/v0/listing_json_test.go&quot;,
+    &quot;internal/api/handlers/v0/missing_release_internal_test.go&quot;,
     &quot;internal/api/handlers/v0/moderation.go&quot;,
     &quot;internal/api/handlers/v0/namespace_blocks.go&quot;,
     &quot;internal/api/handlers/v0/openapi.go&quot;,
@@ -2777,6 +2798,7 @@
     &quot;internal/api/handlers/v0/version.go&quot;,
     &quot;internal/api/handlers/v0/version_test.go&quot;,
     &quot;internal/api/openapi_compliance_test.go&quot;,
+    &quot;internal/api/registry_postgres_test.go&quot;,
     &quot;internal/api/router/approval_test.go&quot;,
     &quot;internal/api/router/automation_test.go&quot;,
     &quot;internal/api/router/moderation_review_test.go&quot;,
@@ -2803,7 +2825,11 @@
     &quot;internal/database/automation_policy.go&quot;,
     &quot;internal/database/automation_undo.go&quot;,
     &quot;internal/database/coverage_internal_test.go&quot;,
+    &quot;internal/database/coverage_updates.go&quot;,
     &quot;internal/database/database.go&quot;,
+    &quot;internal/database/github_cutover_test.go&quot;,
+    &quot;internal/database/github_namespace.go&quot;,
+    &quot;internal/database/github_namespace_test.go&quot;,
     &quot;internal/database/listing_backfill.go&quot;,
     &quot;internal/database/listing_json.go&quot;,
     &quot;internal/database/listing_json_internal_test.go&quot;,
@@ -2836,6 +2862,7 @@
     &quot;internal/database/migrations/025_moderation_automation.sql&quot;,
     &quot;internal/database/migrations/026_sweep_image_digests.sql&quot;,
     &quot;internal/database/migrations/027_sweep_artifact_cache.sql&quot;,
+    &quot;internal/database/migrations/028_github_namespace_owners.sql&quot;,
     &quot;internal/database/moderation.go&quot;,
     &quot;internal/database/namespace_blocks.go&quot;,
     &quot;internal/database/pool_limits.go&quot;,
@@ -2871,6 +2898,9 @@
     &quot;internal/malware/existence.go&quot;,
     &quot;internal/malware/hosted.go&quot;,
     &quot;internal/malware/hosted_internal_test.go&quot;,
+    &quot;internal/malware/image_evidence.go&quot;,
+    &quot;internal/malware/image_evidence_internal_test.go&quot;,
+    &quot;internal/malware/image_rotation_internal_test.go&quot;,
     &quot;internal/malware/oci_preview.go&quot;,
     &quot;internal/malware/osv.go&quot;,
     &quot;internal/malware/osv_test.go&quot;,
@@ -2895,6 +2925,7 @@
     &quot;internal/service/registry_service.go&quot;,
     &quot;internal/service/registry_service_publish_transaction_test.go&quot;,
     &quot;internal/service/registry_service_test.go&quot;,
+    &quot;internal/service/restore_test.go&quot;,
     &quot;internal/service/service.go&quot;,
     &quot;internal/service/shared_remote_urls_test.go&quot;,
     &quot;internal/service/versioning.go&quot;,
@@ -2991,6 +3022,11 @@
     &quot;pkg/model/argument_test.go&quot;,
     &quot;pkg/model/constants.go&quot;,
     &quot;pkg/model/types.go&quot;,
+    &quot;scripts/github-namespace-activate.sql&quot;,
+    &quot;scripts/github-namespace-backfill.sql&quot;,
+    &quot;scripts/github-namespace-cutover.sql&quot;,
+    &quot;scripts/github-namespace-inventory.sql&quot;,
+    &quot;scripts/github-namespace-recovery.sql&quot;,
     &quot;scripts/mirror_data/fetch_production_data.go&quot;,
     &quot;scripts/mirror_data/load_production_data.go&quot;,
     &quot;scripts/test_endpoints.sh&quot;,
@@ -3872,6 +3908,10 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/auth/github_namespace_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/api/handlers/v0/auth/github_oidc.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -3948,11 +3988,23 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/github_namespace.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/api/handlers/v0/health.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
       &quot;path&quot;: &quot;internal/api/handlers/v0/health_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/image_replay_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/image_scale_internal_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -3965,6 +4017,10 @@
     },
     {
       &quot;path&quot;: &quot;internal/api/handlers/v0/listing_json_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/api/handlers/v0/missing_release_internal_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4116,6 +4172,10 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/api/registry_postgres_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/api/router/approval_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -4220,7 +4280,23 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/database/coverage_updates.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/database/database.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/github_cutover_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/github_namespace.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/github_namespace_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4349,6 +4425,10 @@
     },
     {
       &quot;path&quot;: &quot;internal/database/migrations/027_sweep_artifact_cache.sql&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/database/migrations/028_github_namespace_owners.sql&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -4492,6 +4572,18 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;internal/malware/image_evidence.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/image_evidence_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/malware/image_rotation_internal_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;internal/malware/oci_preview.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -4585,6 +4677,10 @@
     },
     {
       &quot;path&quot;: &quot;internal/service/registry_service_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;internal/service/restore_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -5033,6 +5129,30 @@
     },
     {
       &quot;path&quot;: &quot;pkg/model/types.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;scripts/github-namespace-activate.sql&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;scripts/github-namespace-backfill.md&quot;,
+      &quot;reason&quot;: &quot;outside-rule-scope&quot;
+    },
+    {
+      &quot;path&quot;: &quot;scripts/github-namespace-backfill.sql&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;scripts/github-namespace-cutover.sql&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;scripts/github-namespace-inventory.sql&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;scripts/github-namespace-recovery.sql&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {

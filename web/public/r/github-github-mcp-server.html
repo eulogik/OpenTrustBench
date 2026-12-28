@@ -12,14 +12,14 @@
 <meta property="og:image" content="https://opentrustbench.com/og-image.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"github__github-mcp-server — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of github__github-mcp-server: 0 findings (0 critical), permission scope moderate.","datePublished":"2026-12-21","dateModified":"2026-12-21","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/github-github-mcp-server.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://opentrustbench.com/#org","name":"OpenTrustBench","url":"https://opentrustbench.com/","sameAs":["https://github.com/eulogik/OpenTrustBench"]},{"@type":"Article","headline":"github__github-mcp-server — OpenTrustBench Grade U (Ungraded — insufficient static coverage)","description":"Static security scan of github__github-mcp-server: 0 findings (0 critical), permission scope moderate.","datePublished":"2026-12-28","dateModified":"2026-12-28","author":{"@id":"https://opentrustbench.com/#org"},"publisher":{"@id":"https://opentrustbench.com/#org"},"mainEntityOfPage":"https://opentrustbench.com/r/github-github-mcp-server.html"}]}</script>
 <link rel="preload" href="../assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body data-scan="2026-12-21">
+<body data-scan="2026-12-28">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="nav-inner">
 <a class="brand" href="../"><span class="brand-mark">O</span>OpenTrustBench</a>
@@ -33,12 +33,12 @@
 <p class="eyebrow">Trust Card · Static snapshot</p>
 <h1>github__github-mcp-server <span class="grade ">U</span></h1>
 <p class="lede"><strong style="color:var(--text)">Ungraded — insufficient static coverage</strong> · 0 findings (0 critical) · scope moderate · Not ranked: insufficient static coverage.</p>
-<p class="muted">Scanned 2026-12-21 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream github/github-mcp-server @ df181e5 (2026-12-20)</p>
+<p class="muted">Scanned 2026-12-28 · engine v0.1.3 (8 regex rules, OWASP-mapped) · upstream github/github-mcp-server @ abadc77 (2026-12-24)</p>
 <h2>Score breakdown</h2>
 <p>No numeric score or breakdown: insufficient static coverage. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <p class="muted">Insufficient static coverage: Unsupported source present. Findings remain actionable; absence of findings is not evidence of safety.</p>
 <h2>Coverage: limited</h2>
-<p>Static-heuristic scope: 43 analyzed / 769 discovered files; 380 unsupported source files; 727 excluded; 0 read errors; 0 truncations. This is not a semantic coverage percentage or proof of safety.</p>
+<p>Static-heuristic scope: 45 analyzed / 778 discovered files; 387 unsupported source files; 734 excluded; 0 read errors; 0 truncations. This is not a semantic coverage percentage or proof of safety.</p>
 <ul><li>Unsupported source present</li><li>Coverage describes the files read and regex rules applied, not semantic, runtime, or dependency coverage.</li><li>Supported code is JavaScript, TypeScript, and Python; JSON/YAML receive only the credential rule.</li><li>Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.</li><li>Ignored directories, declarations, and non-implementation assets are outside rule scope.</li></ul>
 <details><summary>File coverage, applied rules and scan limits</summary><pre>{
   &quot;mode&quot;: &quot;static-heuristic&quot;,
@@ -52,7 +52,7 @@
     &quot;Skill instructions and other prose are not code-analyzed; declared controls are not verified enforcement.&quot;,
     &quot;Ignored directories, declarations, and non-implementation assets are outside rule scope.&quot;
   ],
-  &quot;discoveredFiles&quot;: 769,
+  &quot;discoveredFiles&quot;: 778,
   &quot;analyzedFiles&quot;: [
     {
       &quot;path&quot;: &quot;.gemini-plugin/mcp.json&quot;,
@@ -138,7 +138,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/go.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 1191,
+      &quot;bytes&quot;: 2994,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -183,7 +183,7 @@
     {
       &quot;path&quot;: &quot;.github/workflows/mcp-diff.yml&quot;,
       &quot;scope&quot;: &quot;data&quot;,
-      &quot;bytes&quot;: 7092,
+      &quot;bytes&quot;: 10832,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-002&quot;
@@ -325,7 +325,7 @@
     {
       &quot;path&quot;: &quot;ui/src/apps/get-me/App.tsx&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 6310,
+      &quot;bytes&quot;: 6526,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -437,7 +437,39 @@
     {
       &quot;path&quot;: &quot;ui/src/hooks/useMcpApp.ts&quot;,
       &quot;scope&quot;: &quot;code&quot;,
-      &quot;bytes&quot;: 4512,
+      &quot;bytes&quot;: 4473,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;ui/src/lib/links.test.ts&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 1708,
+      &quot;nonEmpty&quot;: true,
+      &quot;ruleIds&quot;: [
+        &quot;AT-SEC-001&quot;,
+        &quot;AT-SEC-002&quot;,
+        &quot;AT-SEC-003&quot;,
+        &quot;AT-SEC-004&quot;,
+        &quot;AT-SEC-005&quot;,
+        &quot;AT-SEC-006&quot;,
+        &quot;AT-SEC-007&quot;,
+        &quot;AT-COMP-001&quot;
+      ]
+    },
+    {
+      &quot;path&quot;: &quot;ui/src/lib/links.ts&quot;,
+      &quot;scope&quot;: &quot;code&quot;,
+      &quot;bytes&quot;: 663,
       &quot;nonEmpty&quot;: true,
       &quot;ruleIds&quot;: [
         &quot;AT-SEC-001&quot;,
@@ -641,6 +673,8 @@
     &quot;pkg/github/fields_filtering_test.go&quot;,
     &quot;pkg/github/fields_telemetry.go&quot;,
     &quot;pkg/github/fields_telemetry_test.go&quot;,
+    &quot;pkg/github/files_extension.go&quot;,
+    &quot;pkg/github/files_extension_test.go&quot;,
     &quot;pkg/github/find_duplicate.go&quot;,
     &quot;pkg/github/find_duplicate_test.go&quot;,
     &quot;pkg/github/gists.go&quot;,
@@ -731,11 +765,14 @@
     &quot;pkg/github/secret_scanning_test.go&quot;,
     &quot;pkg/github/security_advisories.go&quot;,
     &quot;pkg/github/security_advisories_test.go&quot;,
+    &quot;pkg/github/security_alert_fields_test.go&quot;,
     &quot;pkg/github/security_outputs.go&quot;,
     &quot;pkg/github/server.go&quot;,
     &quot;pkg/github/server_test.go&quot;,
     &quot;pkg/github/skills.go&quot;,
     &quot;pkg/github/skills_test.go&quot;,
+    &quot;pkg/github/tool_call_logging.go&quot;,
+    &quot;pkg/github/tool_call_logging_test.go&quot;,
     &quot;pkg/github/tool_scopes.go&quot;,
     &quot;pkg/github/tool_scopes_test.go&quot;,
     &quot;pkg/github/tools.go&quot;,
@@ -785,6 +822,7 @@
     &quot;pkg/github/update_secret_scanning_alert_test.go&quot;,
     &quot;pkg/github/workflow_enums.go&quot;,
     &quot;pkg/github/workflow_prompts.go&quot;,
+    &quot;pkg/github/workflow_prompts_test.go&quot;,
     &quot;pkg/http/handler.go&quot;,
     &quot;pkg/http/handler_test.go&quot;,
     &quot;pkg/http/headers/headers.go&quot;,
@@ -854,6 +892,7 @@
     &quot;pkg/lockdown/lockdown_test.go&quot;,
     &quot;pkg/log/io.go&quot;,
     &quot;pkg/log/io_test.go&quot;,
+    &quot;pkg/observability/logger_context.go&quot;,
     &quot;pkg/observability/metrics/metrics.go&quot;,
     &quot;pkg/observability/metrics/noop_sink.go&quot;,
     &quot;pkg/observability/metrics/noop_sink_test.go&quot;,
@@ -2188,6 +2227,14 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;pkg/github/files_extension.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/files_extension_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;pkg/github/find_duplicate.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -2548,6 +2595,10 @@
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
+      &quot;path&quot;: &quot;pkg/github/security_alert_fields_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
       &quot;path&quot;: &quot;pkg/github/security_outputs.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
@@ -2565,6 +2616,14 @@
     },
     {
       &quot;path&quot;: &quot;pkg/github/skills_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/tool_call_logging.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/tool_call_logging_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -2761,6 +2820,10 @@
     },
     {
       &quot;path&quot;: &quot;pkg/github/workflow_prompts.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/github/workflow_prompts_test.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
@@ -3037,6 +3100,10 @@
     },
     {
       &quot;path&quot;: &quot;pkg/log/io_test.go&quot;,
+      &quot;reason&quot;: &quot;unsupported-implementation&quot;
+    },
+    {
+      &quot;path&quot;: &quot;pkg/observability/logger_context.go&quot;,
       &quot;reason&quot;: &quot;unsupported-implementation&quot;
     },
     {
